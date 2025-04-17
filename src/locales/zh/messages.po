@@ -563,10 +563,6 @@ msgid "Closing..."
 msgstr ""
 
 #: src/App/App.js
-msgid "Coinbase Wallet"
-msgstr "Coinbase钱包"
-
-#: src/App/App.js
 msgid "Coinbase Wallet not detected."
 msgstr "无法侦测Coinbase钱包"
 
@@ -658,7 +654,6 @@ msgstr "确认交换"
 msgid "Connect"
 msgstr "连接"
 
-#: src/App/App.js
 #: src/components/Exchange/SwapBox.js
 #: src/components/Header/AppHeaderUser.tsx
 #: src/components/Migration/Migration.js
@@ -1648,10 +1643,6 @@ msgstr "超过了最大{0}做空范围"
 #: src/pages/Stake/StakeV1.js
 msgid "Max: {0}"
 msgstr "最高: {0}"
-
-#: src/App/App.js
-msgid "MetaMask"
-msgstr "MetaMask"
 
 #: src/App/App.js
 msgid "MetaMask not detected."
@@ -3222,10 +3213,6 @@ msgstr "钱包未连接"
 #: src/pages/Stake/StakeV1.js
 msgid "Wallet not yet connected"
 msgstr "钱包尚未连接"
-
-#: src/App/App.js
-msgid "WalletConnect"
-msgstr "连接钱包"
 
 #: src/pages/Dashboard/DashboardV2.js
 #: src/pages/Dashboard/DashboardV2.js

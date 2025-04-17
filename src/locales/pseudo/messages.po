@@ -563,10 +563,6 @@ msgid "Closing..."
 msgstr ""
 
 #: src/App/App.js
-msgid "Coinbase Wallet"
-msgstr ""
-
-#: src/App/App.js
 msgid "Coinbase Wallet not detected."
 msgstr ""
 
@@ -658,7 +654,6 @@ msgstr ""
 msgid "Connect"
 msgstr ""
 
-#: src/App/App.js
 #: src/components/Exchange/SwapBox.js
 #: src/components/Header/AppHeaderUser.tsx
 #: src/components/Migration/Migration.js
@@ -1644,10 +1639,6 @@ msgstr ""
 #: src/pages/Stake/StakeV1.js
 #: src/pages/Stake/StakeV1.js
 msgid "Max: {0}"
-msgstr ""
-
-#: src/App/App.js
-msgid "MetaMask"
 msgstr ""
 
 #: src/App/App.js
@@ -3218,10 +3209,6 @@ msgstr ""
 
 #: src/pages/Stake/StakeV1.js
 msgid "Wallet not yet connected"
-msgstr ""
-
-#: src/App/App.js
-msgid "WalletConnect"
 msgstr ""
 
 #: src/pages/Dashboard/DashboardV2.js

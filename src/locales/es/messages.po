@@ -563,10 +563,6 @@ msgid "Closing..."
 msgstr ""
 
 #: src/App/App.js
-msgid "Coinbase Wallet"
-msgstr "Coinbase Wallet"
-
-#: src/App/App.js
 msgid "Coinbase Wallet not detected."
 msgstr "Coinbase Wallet no detectada."
 
@@ -658,7 +654,6 @@ msgstr "Confirma Intercambio"
 msgid "Connect"
 msgstr "Conectar"
 
-#: src/App/App.js
 #: src/components/Exchange/SwapBox.js
 #: src/components/Header/AppHeaderUser.tsx
 #: src/components/Migration/Migration.js
@@ -1648,10 +1643,6 @@ msgstr "Superados cortos Máx. de {0}"
 #: src/pages/Stake/StakeV1.js
 msgid "Max: {0}"
 msgstr "Máx: {0}"
-
-#: src/App/App.js
-msgid "MetaMask"
-msgstr "MetaMask"
 
 #: src/App/App.js
 msgid "MetaMask not detected."
@@ -3222,10 +3213,6 @@ msgstr "Monedero no conectado"
 #: src/pages/Stake/StakeV1.js
 msgid "Wallet not yet connected"
 msgstr "Monedero no conectado todavía"
-
-#: src/App/App.js
-msgid "WalletConnect"
-msgstr "WalletConnect"
 
 #: src/pages/Dashboard/DashboardV2.js
 #: src/pages/Dashboard/DashboardV2.js

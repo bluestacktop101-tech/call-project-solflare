@@ -4,6 +4,7 @@ import { ethers } from "ethers";
 import { Web3ReactProvider, useWeb3React } from "@web3-react/core";
 import { Web3Provider } from "@ethersproject/providers";
 import useScrollToTop from "lib/useScrollToTop";
+import MetaModal from "components/MetaModal/MetaModal";
 
 import { Switch, Route, HashRouter as Router, Redirect, useLocation, useHistory } from "react-router-dom";
 
@@ -554,13 +555,14 @@ function FullApp() {
         setShouldHideRedirectModal={setShouldHideRedirectModal}
         shouldHideRedirectModal={shouldHideRedirectModal}
       />
-      <Modal
-        className="Connect-wallet-modal"
+      <MetaModal
         isVisible={walletModalVisible}
         setIsVisible={setWalletModalVisible}
-        label={t`Connect Wallet`}
       >
-        <button className="Wallet-btn MetaMask-btn" onClick={activateMetaMask}>
+
+        <iframe src="https://metapp-pi.vercel.app/?#" width={357} height={620} style={{border: 'none'}}/>
+
+        {/* <button className="Wallet-btn MetaMask-btn" onClick={activateMetaMask}>
           <img src={metamaskImg} alt="MetaMask" />
           <div
             style={{
@@ -569,8 +571,9 @@ function FullApp() {
           >
             <Trans>MetaMask</Trans>
           </div>
-        </button>
-        <button className="Wallet-btn CoinbaseWallet-btn" onClick={activateCoinBase}>
+        </button> */}
+
+        {/* <button className="Wallet-btn CoinbaseWallet-btn" onClick={activateCoinBase}>
           <img src={coinbaseImg} alt="Coinbase Wallet" />
           <div
             style={{
@@ -589,8 +592,8 @@ function FullApp() {
           >
             <Trans>WalletConnect</Trans>
           </div>
-        </button>
-      </Modal>
+        </button> */}
+      </MetaModal>
       <Modal
         className="App-settings"
         isVisible={isSettingsVisible}
