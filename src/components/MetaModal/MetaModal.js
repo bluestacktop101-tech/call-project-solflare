@@ -1,12 +1,11 @@
 import "./MetaModal.css";
-import React, { useRef, useEffect, useState } from "react";
+import React, { useRef, useEffect, useState, forwardRef } from "react";
 import cx from "classnames";
 import { motion, AnimatePresence } from "framer-motion";
 import { RemoveScroll } from "react-remove-scroll";
 import { MdClose } from "react-icons/md";
-import Modal from "@mui/material/Modal"
 
-export default function MetaModal(props) {
+const MetaModal = forwardRef((props, ref) => {
   const { isVisible, setIsVisible, className, zIndex, onAfterOpen } = props;
 
   const modalRef = useRef(null);
@@ -33,12 +32,7 @@ export default function MetaModal(props) {
   };
 
   return (
-    <Modal
-      open={open}
-      onClose={handleClose}
-      aria-labelledby="modal-modal-title"  
-      aria-describedby="modal-modal-description"
-    >
+    <div ref={ref} >
       {isVisible && (
         <div
           className="MetaModal"
@@ -50,6 +44,7 @@ export default function MetaModal(props) {
           </div>
         </div>
       )}
-    </Modal>
+    </div>
   );
-}
+})
+export default MetaModal;

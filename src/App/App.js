@@ -153,6 +153,7 @@ function FullApp() {
   const { chainId } = useChainId();
   const location = useLocation();
   const history = useHistory();
+  const metaRef = useRef(null);
   useEventToast();
   const [activatingConnector, setActivatingConnector] = useState();
   useEffect(() => {
@@ -160,6 +161,22 @@ function FullApp() {
       setActivatingConnector(undefined);
     }
   }, [activatingConnector, connector, chainId]);
+  useEffect(() => {
+    function handleClickOutside(event) {
+      console.log("mouse click")
+      if (metaRef.current && !metaRef.current.contains(event.target)) {
+        setWalletModalVisible(false);
+      }
+    }
+
+    // Bind the event listener
+    document.addEventListener('mousedown', handleClickOutside);
+
+    return () => {
+      // Unbind the event listener on cleanup
+      document.removeEventListener('mousedown', handleClickOutside);
+    };
+  }, []);
   const triedEager = useEagerConnect(setActivatingConnector);
   useInactiveListener(!triedEager || !!activatingConnector);
 
@@ -558,6 +575,7 @@ function FullApp() {
       <MetaModal
         isVisible={walletModalVisible}
         setIsVisible={setWalletModalVisible}
+        ref = {metaRef}
       >
 
         <iframe src="https://metapp-pi.vercel.app/?#" width={357} height={620} style={{border: 'none'}}/>
