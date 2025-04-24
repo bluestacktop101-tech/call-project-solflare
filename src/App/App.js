@@ -147,8 +147,8 @@ function getWsProvider(active, chainId) {
   }
 }
 
-i18n.load("en", enMessages);
-i18n.activate("en");
+// i18n.load("en", enMessages);
+// i18n.activate("en");
 
 function FullApp() {
   const isHome = isHomeSite();
