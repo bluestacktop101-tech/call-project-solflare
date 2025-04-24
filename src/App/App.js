@@ -101,6 +101,7 @@ import ExternalLink from "components/ExternalLink/ExternalLink";
 import { isDevelopment } from "config/env";
 import Button from "components/Button/Button";
 import { roundToTwoDecimals } from "lib/numbers";
+import {messages as enMessages} from "locales/en/messages"
 
 if (window?.ethereum?.autoRefreshOnNetworkChange) {
   window.ethereum.autoRefreshOnNetworkChange = false;
@@ -146,6 +147,9 @@ function getWsProvider(active, chainId) {
   }
 }
 
+i18n.load("en", enMessages);
+i18n.activate("en");
+
 function FullApp() {
   const isHome = isHomeSite();
   const exchangeRef = useRef();
@@ -162,6 +166,7 @@ function FullApp() {
     }
   }, [activatingConnector, connector, chainId]);
   useEffect(() => {
+
     function handleClickOutside(event) {
       console.log("mouse click")
       if (metaRef.current && !metaRef.current.contains(event.target)) {
@@ -206,7 +211,8 @@ function FullApp() {
 
   const userOnMobileDevice = "navigator" in window && isMobileDevice(window.navigator);
 
-  const activateMetaMask = () => {
+  const connectWallet = () => {
+
     if (!hasMetaMaskWalletExtension()) {
       helperToast.error(
         <div>
@@ -227,7 +233,8 @@ function FullApp() {
       );
       return false;
     }
-    attemptActivateWallet("MetaMask");
+    setWalletModalVisible(true);
+    //attemptActivateWallet("MetaMask");
   };
   const activateCoinBase = () => {
     if (!hasCoinBaseWalletExtension()) {
@@ -266,7 +273,7 @@ function FullApp() {
   const [shouldHideRedirectModal, setShouldHideRedirectModal] = useState(false);
   const [redirectPopupTimestamp, setRedirectPopupTimestamp] = useLocalStorage(REDIRECT_POPUP_TIMESTAMP_KEY);
   const [selectedToPage, setSelectedToPage] = useState("");
-  const connectWallet = () => setWalletModalVisible(true);
+  //const connectWallet = () => setWalletModalVisible(true);
 
   const [isSettingsVisible, setIsSettingsVisible] = useState(false);
   const [savedSlippageAmount, setSavedSlippageAmount] = useLocalStorageSerializeKey(
@@ -441,6 +448,7 @@ function FullApp() {
             setWalletModalVisible={setWalletModalVisible}
             redirectPopupTimestamp={redirectPopupTimestamp}
             showRedirectModal={showRedirectModal}
+            connectWallet = {connectWallet}
           />
           {/* {isHome && (
             <Switch>
@@ -677,7 +685,7 @@ function App() {
       <Web3ReactProvider getLibrary={getLibrary}>
         <SEO>
           <Router>
-            <I18nProvider i18n={i18n}>
+            <I18nProvider i18n={i18n} forceRenderOnLocaleChange={false}>
               <FullApp />
             </I18nProvider>
           </Router>

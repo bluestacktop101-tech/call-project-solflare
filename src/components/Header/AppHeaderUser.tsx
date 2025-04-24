@@ -24,6 +24,7 @@ type Props = {
   disconnectAccountAndCloseSettings: () => void;
   redirectPopupTimestamp: number;
   showRedirectModal: (to: string) => void;
+  connectWallet: () => boolean;
 };
 
 const NETWORK_OPTIONS = [
@@ -48,6 +49,7 @@ export function AppHeaderUser({
   disconnectAccountAndCloseSettings,
   redirectPopupTimestamp,
   showRedirectModal,
+  connectWallet
 }: Props) {
   const { chainId } = useChainId();
   const { active, account } = useWeb3React();
@@ -81,7 +83,7 @@ export function AppHeaderUser({
           onNetworkSelect={onNetworkSelect}
           openSettings={openSettings}
         />
-        <ConnectWalletButton onClick={() => setWalletModalVisible(true)}>
+        <ConnectWalletButton onClick={connectWallet}>
           {small ? <Trans>Connect</Trans> : <Trans>Connect Wallet</Trans>}
         </ConnectWalletButton>
       </div>

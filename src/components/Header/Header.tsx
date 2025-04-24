@@ -36,6 +36,7 @@ type Props = {
   setWalletModalVisible: (visible: boolean) => void;
   redirectPopupTimestamp: number;
   showRedirectModal: (to: string) => void;
+  connectWallet : () => boolean;
 };
 
 export function Header({
@@ -44,6 +45,7 @@ export function Header({
   setWalletModalVisible,
   redirectPopupTimestamp,
   showRedirectModal,
+  connectWallet
 }: Props) {
   const [isDrawerVisible, setIsDrawerVisible] = useState(false);
   const [isNativeSelectorModalVisible, setIsNativeSelectorModalVisible] = useState(false);
@@ -112,6 +114,7 @@ export function Header({
               setWalletModalVisible={setWalletModalVisible}
               redirectPopupTimestamp={redirectPopupTimestamp}
               showRedirectModal={showRedirectModal}
+              connectWallet = {connectWallet}
             />
           </div>
         </div>
@@ -139,6 +142,7 @@ export function Header({
                 setWalletModalVisible={setWalletModalVisible}
                 redirectPopupTimestamp={redirectPopupTimestamp}
                 showRedirectModal={showRedirectModal}
+                connectWallet = {connectWallet}
               />
             </div>
           </div>
