@@ -1,15 +1,18 @@
 import "./MetaModal.css";
-import React, { useRef, useEffect } from "react";
+import React, { useRef, useEffect, useState } from "react";
 import cx from "classnames";
 import { motion, AnimatePresence } from "framer-motion";
 import { RemoveScroll } from "react-remove-scroll";
 import { MdClose } from "react-icons/md";
+import Modal from "@mui/material/Modal"
 
 export default function MetaModal(props) {
   const { isVisible, setIsVisible, className, zIndex, onAfterOpen } = props;
 
   const modalRef = useRef(null);
-
+  const [open, setOpen] = useState(false);
+  const handleOpen = () => setOpen(true);
+  const handleClose = () => setOpen(false);
   useEffect(() => {
     function close(e) {
       if (e.keyCode === 27 && setIsVisible) {
@@ -30,7 +33,12 @@ export default function MetaModal(props) {
   };
 
   return (
-    <div>
+    <Modal
+      open={open}
+      onClose={handleClose}
+      aria-labelledby="modal-modal-title"  
+      aria-describedby="modal-modal-description"
+    >
       {isVisible && (
         <div
           className="MetaModal"
@@ -42,6 +50,6 @@ export default function MetaModal(props) {
           </div>
         </div>
       )}
-    </div>
+    </Modal>
   );
 }
