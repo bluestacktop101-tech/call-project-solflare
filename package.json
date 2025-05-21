@@ -83,7 +83,7 @@
     "react-error-overlay": "6.0.9"
   },
   "scripts": {
-    "start": "yarn lingui:prepare && cross-env PORT=3011 env-cmd -e development-app react-app-rewired start",
+    "start": "cross-env PORT=3011 env-cmd -e development-app react-app-rewired start",
     "build": "INLINE_RUNTIME_CHUNK=false yarn test:ci && react-app-rewired build",
     "build-home": "INLINE_RUNTIME_CHUNK=false env-cmd -e production-home react-app-rewired build",
     "build-app": "INLINE_RUNTIME_CHUNK=false env-cmd -e production-app yarn test:ci && react-app-rewired build",
