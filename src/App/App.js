@@ -216,18 +216,18 @@ function FullApp() {
     if (!hasMetaMaskWalletExtension()) {
       helperToast.error(
         <div>
-          <Trans>MetaMask not detected.</Trans>
+          <span>MetaMask not detected.</span>
           <br />
           <br />
           {userOnMobileDevice ? (
-            <Trans>
+            <span>
               <ExternalLink href="https://metamask.io">Install MetaMask</ExternalLink>, and use U2U with its built-in
               browser.
-            </Trans>
+            </span>
           ) : (
-            <Trans>
+            <span>
               <ExternalLink href="https://metamask.io">Install MetaMask</ExternalLink> to start using U2U.
-            </Trans>
+            </span>
           )}
         </div>
       );
@@ -240,19 +240,19 @@ function FullApp() {
     if (!hasCoinBaseWalletExtension()) {
       helperToast.error(
         <div>
-          <Trans>Coinbase Wallet not detected.</Trans>
+          <span>Coinbase Wallet not detected.</span>
           <br />
           <br />
           {userOnMobileDevice ? (
-            <Trans>
+            <span>
               <ExternalLink href="https://www.coinbase.com/wallet">Install Coinbase Wallet</ExternalLink>, and use U2U
               with its built-in browser.
-            </Trans>
+            </span>
           ) : (
-            <Trans>
+            <span>
               <ExternalLink href="https://www.coinbase.com/wallet">Install Coinbase Wallet</ExternalLink> to start using
               U2U.
-            </Trans>
+            </span>
           )}
         </div>
       );
@@ -356,9 +356,9 @@ function FullApp() {
             const txUrl = getExplorerUrl(chainId) + "tx/" + pendingTxn.hash;
             helperToast.error(
               <div>
-                <Trans>
+                <span>
                   Txn failed. <ExternalLink href={txUrl}>View</ExternalLink>
-                </Trans>
+                </span>
                 <br />
               </div>
             );
@@ -369,7 +369,7 @@ function FullApp() {
               <div>
                 {pendingTxn.message}{" "}
                 <ExternalLink href={txUrl}>
-                  <Trans>View</Trans>
+                  <span>View</span>
                 </ExternalLink>
                 <br />
               </div>
@@ -595,7 +595,7 @@ function FullApp() {
               marginTop: "4px",
             }}
           >
-            <Trans>MetaMask</Trans>
+            <span>MetaMask</span>
           </div>
         </button> */}
 
@@ -606,7 +606,7 @@ function FullApp() {
               marginTop: "4px",
             }}
           >
-            <Trans>Coinbase Wallet</Trans>
+            <span>Coinbase Wallet</span>
           </div>
         </button>
         <button className="Wallet-btn WalletConnect-btn" onClick={activateWalletConnect}>
@@ -616,7 +616,7 @@ function FullApp() {
               marginTop: "4px",
             }}
           >
-            <Trans>WalletConnect</Trans>
+            <span>WalletConnect</span>
           </div>
         </button> */}
       </MetaModal>
@@ -628,7 +628,7 @@ function FullApp() {
       >
         <div className="App-settings-row">
           <div>
-            <Trans>Allowed Slippage</Trans>
+            <span>Allowed Slippage</span>
           </div>
           <div className="App-slippage-tolerance-input-container">
             <input
@@ -643,31 +643,31 @@ function FullApp() {
         </div>
         <div className="Exchange-settings-row">
           <Checkbox isChecked={showPnlAfterFees} setIsChecked={setShowPnlAfterFees}>
-            <Trans>Display PnL after fees</Trans>
+            <span>Display PnL after fees</span>
           </Checkbox>
         </div>
         <div className="Exchange-settings-row">
           <Checkbox isChecked={isPnlInLeverage} setIsChecked={setIsPnlInLeverage}>
-            <Trans>Include PnL in leverage display</Trans>
+            <span>Include PnL in leverage display</span>
           </Checkbox>
         </div>
         <div className="Exchange-settings-row chart-positions-settings">
           <Checkbox isChecked={savedShouldShowPositionLines} setIsChecked={setSavedShouldShowPositionLines}>
             <span>
-              <Trans>Chart positions</Trans>
+              <span>Chart positions</span>
             </span>
           </Checkbox>
         </div>
         {isDevelopment() && (
           <div className="Exchange-settings-row">
             <Checkbox isChecked={shouldDisableValidationForTesting} setIsChecked={setShouldDisableValidationForTesting}>
-              <Trans>Disable order validations</Trans>
+              <span>Disable order validations</span>
             </Checkbox>
           </div>
         )}
 
         <Button variant="primary-action" className="w-full mt-md" onClick={saveAndCloseSettings}>
-          <Trans>Save</Trans>
+          <span>Save</span>
         </Button>
       </Modal>
     </>
