@@ -525,7 +525,7 @@ export default function PositionEditor(props) {
                     {maxAmount && (
                       <div className="muted align-right clickable" onClick={() => setFromValue(maxAmountFormattedFree)}>
                         <span className="title-edit-position-muted">Balance:&nbsp;</span>
-                        <Trans>{maxAmountFormatted}</Trans>
+                        <span>{maxAmountFormatted}</span>
                       </div>
                     )}
                   </div>
@@ -546,7 +546,7 @@ export default function PositionEditor(props) {
                             setFromValue(maxAmountFormattedFree);
                           }}
                         >
-                          <Trans>MAX</Trans>
+                          <span>MAX</span>
                         </button>
                       )}
                     </div>
@@ -561,13 +561,13 @@ export default function PositionEditor(props) {
                   )}
                   <div className="Exchange-info-row size">
                     <div className="Exchange-info-label">
-                      <Trans>Size</Trans>
+                      <span>Size</span>
                     </div>
                     <div className="align-right">{formatAmount(position.size, USD_DECIMALS, 2, true)} USD</div>
                   </div>
                   <div className="Exchange-info-row collateral">
                     <div className="Exchange-info-label">
-                      <Trans>Collateral ({collateralToken.symbol})</Trans>
+                      <span>Collateral ({collateralToken.symbol})</span>
                     </div>
                     <div className="align-right">
                       {!nextCollateral && (
@@ -586,7 +586,7 @@ export default function PositionEditor(props) {
                   </div>
                   <div className="Exchange-info-row leverage">
                     <div className="Exchange-info-label">
-                      <Trans>Leverage</Trans>
+                      <span>Leverage</span>
                     </div>
                     <div className="align-right">
                       {!nextLeverage && <div>{formatAmount(position.leverage, 4, 2, true)}x</div>}
@@ -603,19 +603,19 @@ export default function PositionEditor(props) {
                   </div>
                   <div className="Exchange-info-row market-price">
                     <div className="Exchange-info-label">
-                      <Trans>Market Price</Trans>
+                      <span>Market Price</span>
                     </div>
                     <div className="align-right">${formatAmount(position.markPrice, USD_DECIMALS, 2, true)}</div>
                   </div>
                   <div className="Exchange-info-row entry-price">
                     <div className="Exchange-info-label">
-                      <Trans>Entry Price</Trans>
+                      <span>Entry Price</span>
                     </div>
                     <div className="align-right">${formatAmount(position.averagePrice, USD_DECIMALS, 2, true)}</div>
                   </div>
                   <div className="Exchange-info-row liq-price">
                     <div className="Exchange-info-label">
-                      <Trans>Liq. Price</Trans>
+                      <span>Liq. Price</span>
                     </div>
                     <div className="align-right">
                       {!nextLiquidationPrice && (
@@ -638,7 +638,7 @@ export default function PositionEditor(props) {
 
                   <div className="Exchange-info-row execution-fee">
                     <div className="Exchange-info-label">
-                      <Trans>Execution Fee</Trans>
+                      <span>Execution Fee</span>
                     </div>
                     <div className="align-right">
                       <FeesTooltip

@@ -19,7 +19,7 @@ export default function NetValueTooltip({ position, isMobile }: Props) {
       renderContent={() => {
         return (
           <>
-            <Trans>Net Value: Initial Collateral + PnL - Borrow Fee - Close Fee</Trans>
+            <span>Net Value: Initial Collateral + PnL - Borrow Fee - Close Fee</span>
             <br />
             <br />
             <StatsTooltipRow

@@ -320,7 +320,7 @@ export default function DashboardV2() {
               <br />
               {currentWeightBps.lt(targetWeightBps) && (
                 <div className="text-white">
-                  <Trans>
+                  <span>
                     {tokenInfo.symbol} is below its target weight.
                     <br />
                     <br />
@@ -333,12 +333,12 @@ export default function DashboardV2() {
                       swap
                     </Link>{" "}
                     {tokenInfo.symbol} for other tokens.
-                  </Trans>
+                  </span>
                 </div>
               )}
               {currentWeightBps.gt(targetWeightBps) && (
                 <div className="text-white">
-                  <Trans>
+                  <span>
                     {tokenInfo.symbol} is above its target weight.
                     <br />
                     <br />
@@ -347,13 +347,13 @@ export default function DashboardV2() {
                       swap
                     </Link>{" "}
                     tokens for {tokenInfo.symbol}.
-                  </Trans>
+                  </span>
                 </div>
               )}
               <br />
               <div>
                 <ExternalLink href="">
-                  <Trans>More Info</Trans>
+                  <span>More Info</span>
                 </ExternalLink>
               </div>
             </>
@@ -482,13 +482,13 @@ export default function DashboardV2() {
           <div className="section-title-icon"></div>
           <div className="section-title-content">
             <div className="Page-title dashboard">
-              <Trans>Overview Stats</Trans>
+              <span>Overview Stats</span>
               <ChainCard />
             </div>
             <div className="Page-description">
-              <Trans>
+              <span>
                 {chainName} Total Stats start from {totalStatsStartDate}.<br />
-              </Trans>{" "}
+              </span>{" "}
             </div>
           </div>
         </div>
@@ -539,7 +539,7 @@ export default function DashboardV2() {
               <div className="App-card-content">
                 <div className="App-card-row dashboard">
                   <div className="label">
-                    <Trans>AUM</Trans>
+                    <span>AUM</span>
                   </div>
                   <div>
                     <TooltipComponent
@@ -553,19 +553,19 @@ export default function DashboardV2() {
                 </div>
                 <div className="App-card-row dashboard">
                   <div className="label">
-                    <Trans>ULP Pool</Trans>
+                    <span>ULP Pool</span>
                   </div>
                   <div>
                     <TooltipComponent
                       handle={`$${formatAmount(aum, USD_DECIMALS, 0, true)}`}
                       position="right-bottom"
                       renderContent={() => (
-                        <Trans>
+                        <span>
                           <p>Total value of tokens in ULP pool ({chainName}).</p>
                           <p>
                             Other websites may show a higher value as they add positions' collaterals to the ULP pool.
                           </p>
-                        </Trans>
+                        </span>
                       )}
                     />
                   </div>
@@ -573,7 +573,7 @@ export default function DashboardV2() {
                 {feesSummary?.lastUpdatedAt ? (
                   <div className="App-card-row dashboard">
                     <div className="label">
-                      <Trans>Fees since</Trans> {formatDate(feesSummary.lastUpdatedAt)}
+                      <span>Fees since</span> {formatDate(feesSummary.lastUpdatedAt)}
                     </div>
                     <div>
                       <TooltipComponent
@@ -610,7 +610,7 @@ export default function DashboardV2() {
               <div className="App-card-content">
                 <div className="App-card-row dashboard">
                   <div className="label">
-                    <Trans>Total Fees</Trans>
+                    <span>Total Fees</span>
                   </div>
                   <div>
                     <TooltipComponent
@@ -632,7 +632,7 @@ export default function DashboardV2() {
                 </div>
                 <div className="App-card-row dashboard">
                   <div className="label">
-                    <Trans>Total Volume</Trans>
+                    <span>Total Volume</span>
                   </div>
                   <div>
                     <TooltipComponent
@@ -654,7 +654,7 @@ export default function DashboardV2() {
                 </div>
                 <div className="App-card-row dashboard">
                   <div className="label">
-                    <Trans>Total Users</Trans>
+                    <span>Total Users</span>
                   </div>
                   <div>
                     <TooltipComponent
@@ -676,7 +676,7 @@ export default function DashboardV2() {
                 </div>
                 <div className="App-card-row dashboard">
                   <div className="label">
-                    <Trans>Floor Price Fund</Trans>
+                    <span>Floor Price Fund</span>
                   </div>
                   <div>${formatAmount(totalFloorPriceFundUsd, 30, 0, true)}</div>
                 </div>
@@ -685,11 +685,11 @@ export default function DashboardV2() {
           </div>
           <div className="Tab-title-section">
             <div className="Page-title dashboard">
-              <Trans>Token Stats</Trans>
+              <span>Token Stats</span>
               <ChainCard />
             </div>
             <div className="Page-description">
-              <Trans>UTX and ULP tokens stats.</Trans>
+              <span>UTX and ULP tokens stats.</span>
             </div>
           </div>
           <div className="DashboardV2-token-cards">
@@ -749,7 +749,7 @@ export default function DashboardV2() {
                             ))}
                           </Pie>
                           <text x={"50%"} y={"50%"} fill="white" textAnchor="middle" dominantBaseline="middle">
-                            <Trans>Distribution</Trans>
+                            <span>Distribution</span>
                           </text>
                           <Tooltip content={<CustomTooltip />} />
                         </PieChart>
@@ -758,7 +758,7 @@ export default function DashboardV2() {
                     <div className="App-card-content dashboard">
                       <div className="App-card-row dashboard">
                         <div className="label">
-                          <Trans>Price</Trans>
+                          <span>Price</span>
                         </div>
                         <div>
                           {!utxPrice && "..."}
@@ -767,19 +767,19 @@ export default function DashboardV2() {
                       </div>
                       <div className="App-card-row dashboard">
                         <div className="label">
-                          <Trans>Supply</Trans>
+                          <span>Supply</span>
                         </div>
                         <div>{formatAmount(totalUtxSupply, UTX_DECIMALS, 0, true)} UTX</div>
                       </div>
                       <div className="App-card-row dashboard">
                         <div className="label">
-                          <Trans>Total Staked</Trans>
+                          <span>Total Staked</span>
                         </div>
                         <div>${formatAmount(stakedUtxSupplyUsd, USD_DECIMALS, 0, true)}</div>
                       </div>
                       <div className="App-card-row dashboard">
                         <div className="label">
-                          <Trans>Market Cap</Trans>
+                          <span>Market Cap</span>
                         </div>
                         <div>${formatAmount(utxMarketCap, USD_DECIMALS, 0, true)}</div>
                       </div>
@@ -851,31 +851,31 @@ export default function DashboardV2() {
                     <div className="App-card-content">
                       <div className="App-card-row dashboard">
                         <div className="label">
-                          <Trans>Price</Trans>
+                          <span>Price</span>
                         </div>
                         <div>${formatAmount(ulpPrice, USD_DECIMALS, 3, true)}</div>
                       </div>
                       <div className="App-card-row dashboard">
                         <div className="label">
-                          <Trans>Supply</Trans>
+                          <span>Supply</span>
                         </div>
                         <div>{formatAmount(ulpSupply, ULP_DECIMALS, 0, true)} ULP</div>
                       </div>
                       <div className="App-card-row dashboard">
                         <div className="label">
-                          <Trans>Total Staked</Trans>
+                          <span>Total Staked</span>
                         </div>
                         <div>${formatAmount(ulpMarketCap, USD_DECIMALS, 0, true)}</div>
                       </div>
                       <div className="App-card-row dashboard">
                         <div className="label">
-                          <Trans>Market Cap</Trans>
+                          <span>Market Cap</span>
                         </div>
                         <div>${formatAmount(ulpMarketCap, USD_DECIMALS, 0, true)}</div>
                       </div>
                       <div className="App-card-row dashboard">
                         <div className="label">
-                          <Trans>Stablecoin Percentage</Trans>
+                          <span>Stablecoin Percentage</span>
                         </div>
                         <div>{stablePercentage}%</div>
                       </div>
@@ -887,26 +887,26 @@ export default function DashboardV2() {
             <div className="token-table-wrapper App-card">
               <div className="App-card-title">
                 <div className="dashboard-card-title-mark-left"></div>
-                <Trans>ULP Index Composition</Trans>
+                <span>ULP Index Composition</span>
               </div>
               <div className="App-card-divider"></div>
               <table className="token-table dashboard">
                 <thead>
                   <tr>
                     <th className="token-table-label">
-                      <Trans>Token</Trans>
+                      <span>Token</span>
                     </th>
                     <th className="token-table-label">
-                      <Trans>Price</Trans>
+                      <span>Price</span>
                     </th>
                     <th className="token-table-label">
-                      <Trans>Pool</Trans>
+                      <span>Pool</span>
                     </th>
                     <th className="token-table-label">
-                      <Trans>Weight</Trans>
+                      <span>Weight</span>
                     </th>
                     <th className="token-table-label">
-                      <Trans>Utilization</Trans>
+                      <span>Utilization</span>
                     </th>
                   </tr>
                 </thead>
@@ -1016,13 +1016,13 @@ export default function DashboardV2() {
                     <div className="App-card-content">
                       <div className="App-card-row dashboard">
                         <div className="label">
-                          <Trans>Price</Trans>
+                          <span>Price</span>
                         </div>
                         <div>${formatKeyAmount(tokenInfo, "minPrice", USD_DECIMALS, 2, true)}</div>
                       </div>
                       <div className="App-card-row dashboard">
                         <div className="label">
-                          <Trans>Pool</Trans>
+                          <span>Pool</span>
                         </div>
                         <div>
                           <TooltipComponent
@@ -1057,13 +1057,13 @@ export default function DashboardV2() {
                       </div>
                       <div className="App-card-row dashboard">
                         <div className="label">
-                          <Trans>Weight</Trans>
+                          <span>Weight</span>
                         </div>
                         <div>{getWeightText(tokenInfo)}</div>
                       </div>
                       <div className="App-card-row dashboard">
                         <div className="label">
-                          <Trans>Utilization</Trans>
+                          <span>Utilization</span>
                         </div>
                         <div>{formatAmount(utilization, 2, 2, false)}%</div>
                       </div>

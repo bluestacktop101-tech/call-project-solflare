@@ -142,7 +142,7 @@ export default function ChartTokenSelector(props) {
               }}
               className={cx("App-cta small transparent chart-token-selector", { "default-cursor": isSwap })}
             >
-              <span className="fz-lg fw-600">{value.symbol}USD</span>
+              <span className="fz-lg fw-600">{value.symbol}/USD</span>
             </button>
           </div>
         </div>

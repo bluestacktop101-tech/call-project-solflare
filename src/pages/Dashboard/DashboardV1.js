@@ -434,25 +434,25 @@ export default function DashboardV1() {
           ${formatAmount(tokenStats.aum, USD_DECIMALS, 0, true)}
         </div>
         <div className="Dashboard-title-secondary">
-          <Trans>Assets Under Management</Trans>
+          <span>Assets Under Management</span>
         </div>
       </div>
       {feeText && (
         <div className="Dashboard-fee-info">
-          <Trans>
+          <span>
             Total fees earned since {formatDate(feeHistory[0].to)}: {formatAmount(totalFeesUsd, USD_DECIMALS, 2, true)}{" "}
             USD
             <br />
             Fee assets: {feeText}
-          </Trans>
+          </span>
         </div>
       )}
       <div className="Dashboard-note">
-        <Trans>
+        <span>
           Long positions: {formatAmount(totalLongPositionSizes, USD_DECIMALS, 2, true)} USD, Short positions:{" "}
           {formatAmount(totalShortPositionSizes, USD_DECIMALS, 2, true)} USD,&nbsp;
           {volumeLabel} volume: {formatAmount(volumeInfo.totalVolume, USD_DECIMALS, 2, true)} USD
-        </Trans>
+        </span>
       </div>
       <div className="Dashboard-token-list-container">
         <div className="Dashboard-token-list Dashboard-list">
@@ -485,19 +485,19 @@ export default function DashboardV1() {
             <div className="Dashboard-token-card-bottom App-card-content">
               <div className="Dashboard-token-info App-card-row">
                 <div className="label">
-                  <Trans>Supply</Trans>
+                  <span>Supply</span>
                 </div>
                 <div>{formatAmount(usdgSupply, 18, 0, true)} USDG</div>
               </div>
               <div className="App-card-row">
                 <div className="label">
-                  <Trans>Price</Trans>
+                  <span>Price</span>
                 </div>
                 <div>1.00 USD</div>
               </div>
               <div className="App-card-row">
                 <div className="label">
-                  <Trans>Market Cap</Trans>
+                  <span>Market Cap</span>
                 </div>
                 <div>{formatAmount(usdgSupply, 18, 0, true)} USD</div>
               </div>
@@ -532,19 +532,19 @@ export default function DashboardV1() {
             <div className="Dashboard-token-card-bottom App-card-content">
               <div className="Dashboard-token-info App-card-row">
                 <div className="label">
-                  <Trans>Supply</Trans>
+                  <span>Supply</span>
                 </div>
                 <div>{formatAmount(gmtSupply, 18, 0, true)} GMT</div>
               </div>
               <div className="App-card-row">
                 <div className="label">
-                  <Trans>Price</Trans>
+                  <span>Price</span>
                 </div>
                 <div>{formatAmount(gmtPrice, USD_DECIMALS, 2, true)} USD</div>
               </div>
               <div className="App-card-row">
                 <div className="label">
-                  <Trans>Market Cap</Trans>
+                  <span>Market Cap</span>
                 </div>
                 <div>{formatAmount(gmtMarketCap, USD_DECIMALS, 0, true)} USD</div>
               </div>
@@ -580,19 +580,19 @@ export default function DashboardV1() {
             <div className="Dashboard-token-card-bottom App-card-content">
               <div className="Dashboard-token-info App-card-row">
                 <div className="label">
-                  <Trans>Supply</Trans>
+                  <span>Supply</span>
                 </div>
                 <div>{formatAmount(xgmtSupply, 18, 0, true)} xGMT</div>
               </div>
               <div className="App-card-row">
                 <div className="label">
-                  <Trans>Price</Trans>
+                  <span>Price</span>
                 </div>
                 <div>{formatAmount(xgmtPrice, USD_DECIMALS, 2, true)} USD</div>
               </div>
               <div className="App-card-row">
                 <div className="label">
-                  <Trans>Market Cap</Trans>
+                  <span>Market Cap</span>
                 </div>
                 <div>{formatAmount(xgmtMarketCap, USD_DECIMALS, 0, true)} USD</div>
               </div>
@@ -616,7 +616,7 @@ export default function DashboardV1() {
                 <div className="Dashboard-token-card-bottom App-card-content">
                   <div className="Dashboard-token-info App-card-row">
                     <div className="label">
-                      <Trans>Pool</Trans>
+                      <span>Pool</span>
                     </div>
                     <div>
                       {formatAmount(token.managedAmount, token.decimals, 0, true)} {token.symbol} ($
@@ -626,20 +626,20 @@ export default function DashboardV1() {
                   {showUsdgAmount && (
                     <div className="Dashboard-token-info App-card-row">
                       <div className="label">
-                        <Trans>USDG Debt</Trans>
+                        <span>USDG Debt</span>
                       </div>
                       <div>{formatAmount(token.usdgAmount, 18, 0, true)} USD</div>
                     </div>
                   )}
                   <div className="App-card-row">
                     <div className="label">
-                      <Trans>{volumeLabel} Volume</Trans>
+                      <span>{volumeLabel} Volume</span>
                     </div>
                     <div>{formatAmount(volumeInfo[token.address] || bigNumberify(0), USD_DECIMALS, 2, true)} USD</div>
                   </div>
                   <div className="App-card-row">
                     <div className="label">
-                      <Trans>Utilization</Trans>
+                      <span>Utilization</span>
                     </div>
                     <div>{formatAmount(token.utilization, 2, 2, true)}%</div>
                   </div>
@@ -655,7 +655,7 @@ export default function DashboardV1() {
               ${formatAmount(totalVolumeSum, USD_DECIMALS, 0, true)}
             </div>
             <div className="Dashboard-title-secondary">
-              <Trans>Total Volume Since 28 April 2021</Trans>
+              <span>Total Volume Since 28 April 2021</span>
             </div>
           </div>
           <div className="Dashboard-volume-list Dashboard-list">
@@ -665,7 +665,7 @@ export default function DashboardV1() {
                 <div className="Dashboard-token-card-bottom App-card-content">
                   <div className="Dashboard-token-info App-card-row">
                     <div className="label">
-                      <Trans>Volume</Trans>
+                      <span>Volume</span>
                     </div>
                     <div>{formatAmount(volume.volume, USD_DECIMALS, 2, true)} USD</div>
                   </div>
@@ -682,7 +682,7 @@ export default function DashboardV1() {
             ${numberWithCommas(totalFeesDistributed.toFixed(0))}
           </div>
           <div className="Dashboard-title-secondary">
-            <Trans>Total Fees Distributed</Trans>
+            <span>Total Fees Distributed</span>
           </div>
         </div>
         <div className="Dashboard-list Dashboard-fees-list">
@@ -694,7 +694,7 @@ export default function DashboardV1() {
               <div className="Dashboard-token-card-bottom App-card-content">
                 <div className="Dashboard-token-info App-card-row">
                   <div className="label">
-                    <Trans>Fees</Trans>
+                    <span>Fees</span>
                   </div>
                   <div>{numberWithCommas(parseFloat(feeItem.feeUsd))} USD</div>
                 </div>

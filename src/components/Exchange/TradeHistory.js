@@ -324,24 +324,24 @@ export default function TradeHistory(props) {
 
         if (bigNumberify(params.sizeDelta).eq(0)) {
           return (
-            <Trans>
+            <span>
               Could not execute deposit into {indexToken.symbol} {longOrShortText}
-            </Trans>
+            </span>
           );
         }
 
         return (
           <>
-            <Trans>
+            <span>
               Could not increase {indexToken.symbol} {longOrShortText},
               {`+${formatAmount(params.sizeDelta, USD_DECIMALS, 2, true)}`} USD, Acceptable Price:&nbsp;
               {params.isLong ? "<" : ">"}&nbsp;
-            </Trans>
+            </span>
             <Tooltip
               position="center-top"
               handle={`${formatAmount(params.acceptablePrice, USD_DECIMALS, 2, true)} USD`}
               renderContent={() => (
-                <Trans>Try increasing the "Allowed Slippage", under the Settings menu on the top right.</Trans>
+                <span>Try increasing the "Allowed Slippage", under the Settings menu on the top right.</span>
               )}
             />
           </>
@@ -360,16 +360,16 @@ export default function TradeHistory(props) {
 
         return (
           <>
-            <Trans>
+            <span>
               Could not decrease {indexToken.symbol} {longOrShortText},
               {`+${formatAmount(params.sizeDelta, USD_DECIMALS, 2, true)}`} USD, Acceptable Price:&nbsp;
               {params.isLong ? ">" : "<"}&nbsp;
-            </Trans>
+            </span>
             <Tooltip
               position="right-top"
               handle={`${formatAmount(params.acceptablePrice, USD_DECIMALS, 2, true)} USD`}
               renderContent={() => (
-                <Trans>Try increasing the "Allowed Slippage", under the Settings menu on the top right</Trans>
+                <span>Try increasing the "Allowed Slippage", under the Settings menu on the top right</span>
               )}
             />
           </>
@@ -439,11 +439,11 @@ export default function TradeHistory(props) {
         const liquidationData = getLiquidationData(liquidationsDataMap, params.key, tradeData.timestamp);
         if (liquidationData) {
           return (
-            <Trans>
+            <span>
               {renderLiquidationTooltip(liquidationData, t`Liquidated`)}&nbsp; {indexToken.symbol} {longOrShortText}, -
               {formatAmount(params.size, USD_DECIMALS, 2, true)} USD,&nbsp;
               {indexToken.symbol} Price: ${formatAmount(params.markPrice, USD_DECIMALS, 2, true)} USD
-            </Trans>
+            </span>
           );
         }
         return t`
@@ -629,7 +629,7 @@ export default function TradeHistory(props) {
                   <div className="App-card-row App-card-row-container">
                     <div className="App-card-row-item">
                       <div className="label">
-                        <Trans>Amount</Trans>
+                        <span>Amount</span>
                       </div>
                       <div>{`${action === "Increase" ? "+" : "-"}${formatAmount(
                         sizeDelta,
@@ -640,7 +640,7 @@ export default function TradeHistory(props) {
                     </div>
                     <div className="App-card-row-item">
                       <div className="label">
-                        <Trans>Trigger Condition</Trans>
+                        <span>Trigger Condition</span>
                       </div>
                       <div className="position-list-collateral">{acceptablePrice}</div>
                     </div>
@@ -663,25 +663,25 @@ export default function TradeHistory(props) {
           {tradesWithMessages.length > 0 && (
             <tr className="Exchange-list-header trading-history row">
               <th className="Time">
-                <Trans>Time</Trans>
+                <span>Time</span>
               </th>
               <th className="Symbol">
-                <Trans>Symbol</Trans>
+                <span>Symbol</span>
               </th>
               <th className="Order">
-                <Trans>Order</Trans>
+                <span>Order</span>
               </th>
               <th className="Status">
-                <Trans>Status</Trans>
+                <span>Status</span>
               </th>
               <th className="Trigger">
-                <Trans>Trigger Conditions</Trans>
+                <span>Trigger Conditions</span>
               </th>
               <th className="Side">
-                <Trans>Side</Trans>
+                <span>Side</span>
               </th>
               <th className="Amount">
-                <Trans>Amount</Trans>
+                <span>Amount</span>
               </th>
             </tr>
           )}
@@ -733,12 +733,12 @@ export default function TradeHistory(props) {
         <div className="gap-right">
           {pageIndex > 0 && (
             <Button variant="secondary" onClick={loadPrevPage}>
-              <Trans>Prev</Trans>
+              <span>Prev</span>
             </Button>
           )}
           {trades && trades.length >= TRADES_PAGE_SIZE && (
             <Button variant="secondary" onClick={loadNextPage}>
-              <Trans>Next</Trans>
+              <span>Next</span>
             </Button>
           )}
         </div>

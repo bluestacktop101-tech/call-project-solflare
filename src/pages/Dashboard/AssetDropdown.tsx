@@ -54,7 +54,7 @@ function AssetDropdown({ assetSymbol, assetInfo, marginLeft }: Props) {
                 <ExternalLink href={reserves} className="asset-item">
                   <img className="asset-item-icon" src={nansenPortfolioIcon} alt="Proof of Reserves" />
                   <p>
-                    <Trans>Proof of Reserves</Trans>
+                    <span>Proof of Reserves</span>
                   </p>
                 </ExternalLink>
               )}
@@ -64,7 +64,7 @@ function AssetDropdown({ assetSymbol, assetInfo, marginLeft }: Props) {
             <ExternalLink href={currentExplorer} className="asset-item">
               <img className="asset-item-icon" src={currentIcons.network} alt="Open in explorer" />
               <p>
-                <Trans>Open in Explorer</Trans>
+                <span>Open in Explorer</span>
               </p>
             </ExternalLink>
           </Menu.Item>
@@ -82,7 +82,7 @@ function AssetDropdown({ assetSymbol, assetInfo, marginLeft }: Props) {
                 >
                   <img className="asset-item-icon" src={metamaskIcon} alt={t`Add to Metamask`} />
                   <p>
-                    <Trans>Add to Metamask</Trans>
+                    <span>Add to Metamask</span>
                   </p>
                 </div>
               )}

@@ -67,22 +67,22 @@ export default function OrdersList(props) {
     return (
       <tr className="Exchange-list-header order-list row">
         <th className="Symbol">
-          <Trans>Symbol</Trans>
+          <span>Symbol</span>
         </th>
         <th className="Order">
-          <Trans>Order</Trans>
+          <span>Order</span>
         </th>
         <th className="Type">
-          <Trans>Type</Trans>
+          <span>Type</span>
         </th>
         <th className="Side">
-          <Trans>Side</Trans>
+          <span>Side</span>
         </th>
         <th className="OrderPrice">
-          <Trans>Order Price</Trans>
+          <span>Order Price</span>
         </th>
         <th className="Amount">
-          <Trans>Amount</Trans>
+          <span>Amount</span>
         </th>
         <th className="Edit">
           <div></div>
@@ -147,7 +147,7 @@ export default function OrdersList(props) {
         <>
           <td>
             <button className="Exchange-list-action Edit" onClick={() => onEditClick(order)}>
-              <Trans>Edit</Trans>
+              <span>Edit</span>
             </button>
           </td>
           <td>
@@ -180,7 +180,7 @@ export default function OrdersList(props) {
         const orderId = `${order.type}-${order.index}`;
         const titleText = (
           <>
-            <Trans>Swap</Trans>{" "}
+            <span>Swap</span>{" "}
             {formatAmount(
               order.amountIn,
               fromTokenInfo.decimals,
@@ -196,7 +196,7 @@ export default function OrdersList(props) {
         return (
           <tr className="Exchange-list-item" key={orderId}>
             <td className="Exchange-list-item-type">
-              <Trans>Limit</Trans>
+              <span>Limit</span>
             </td>
             <td>
               <Tooltip
@@ -294,7 +294,7 @@ export default function OrdersList(props) {
             <>
               <td className="Edit">
                 <button className="Exchange-list-action" onClick={() => onEditClick(order)}>
-                  <Trans>Edit</Trans>
+                  <span>Edit</span>
                 </button>
               </td>
               <td className="Close">
@@ -336,7 +336,7 @@ export default function OrdersList(props) {
               <div className="App-card-divider"></div>
               <div className="App-card-row">
                 <div className="label">
-                  <Trans>Price</Trans>
+                  <span>Price</span>
                 </div>
                 <div>
                   <Tooltip
@@ -357,13 +357,13 @@ export default function OrdersList(props) {
               </div>
               <div className="App-card-row">
                 <div className="label">
-                  <Trans>Mark Price</Trans>
+                  <span>Mark Price</span>
                 </div>
                 <div>{getExchangeRateDisplay(markExchangeRate, fromTokenInfo, toTokenInfo)}</div>
               </div>
               <div className="App-card-row">
                 <div className="label">
-                  <Trans>Collateral</Trans>
+                  <span>Collateral</span>
                 </div>
                 <div>
                   ${formatAmount(collateralUSD, USD_DECIMALS, 2, true)} (
@@ -378,10 +378,10 @@ export default function OrdersList(props) {
                   <div className="App-card-divider"></div>
                   <div className="App-card-options">
                     <button className="App-button-option App-card-option" onClick={() => onEditClick(order)}>
-                      <Trans>Edit</Trans>
+                      <span>Edit</span>
                     </button>
                     <button className="App-button-option App-card-option" onClick={() => onCancelClick(order)}>
-                      <Trans>Cancel</Trans>
+                      <span>Cancel</span>
                     </button>
                   </div>
                 </>
@@ -437,7 +437,7 @@ export default function OrdersList(props) {
               {!hideActions && (
                 <div className="App-card-title-small-right">
                   <button className="Exchange-list-action" onClick={() => onEditClick(order)}>
-                    <Trans>Edit</Trans>
+                    <span>Edit</span>
                   </button>
                   <div className="App-card-title-small-right-divider"></div>
                   <button className="Exchange-list-action" onClick={() => onCancelClick(order)}>
@@ -450,13 +450,13 @@ export default function OrdersList(props) {
             <div className="App-card-row App-card-row-container">
               <div className="App-card-row-item">
                 <div className="label">
-                  <Trans>Order</Trans>
+                  <span>Order</span>
                 </div>
                 <div>{orderTitle}</div>
               </div>
               <div className="App-card-row-item">
                 <div className="label">
-                  <Trans>Type</Trans>
+                  <span>Type</span>
                 </div>
                 <div>{order.type === INCREASE ? t`Limit` : t`Trigger`}</div>
               </div>
@@ -464,13 +464,13 @@ export default function OrdersList(props) {
             <div className="App-card-row App-card-row-container">
               <div className="App-card-row-item">
                 <div className="label">
-                  <Trans>Order Price</Trans>
+                  <span>Order Price</span>
                 </div>
                 <div>${formatAmount(order.triggerPrice, USD_DECIMALS, 2, true)}</div>
               </div>
               <div className="App-card-row-item">
                 <div className="label">
-                  <Trans>Amount</Trans>
+                  <span>Amount</span>
                 </div>
                 <div>${sizeDeltaText}</div>
               </div>

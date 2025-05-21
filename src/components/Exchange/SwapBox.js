@@ -320,7 +320,7 @@ export default function SwapBox(props) {
     return (
       <div className="Exchange-info-row">
         <div className="Exchange-info-label">
-          <Trans>Available Liquidity</Trans>
+          <span>Available Liquidity</span>
         </div>
         <div className="align-right text-primary">
           <Tooltip
@@ -1801,7 +1801,7 @@ export default function SwapBox(props) {
   const ERROR_TOOLTIP_MSG = {
     [ErrorCode.InsufficientLiquiditySwap]: t`Swap amount exceeds available liquidity.`,
     [ErrorCode.InsufficientLiquidityLeverage]: (
-      <Trans>
+      <span>
         <p>{toToken.symbol} is required for collateral.</p>
         <p>
           Swap amount from {fromToken.symbol} to {toToken.symbol} exceeds {toToken.symbol} available liquidity. Reduce
@@ -1810,10 +1810,10 @@ export default function SwapBox(props) {
         <ExternalLink href={get1InchSwapUrl(chainId, fromToken.symbol, toToken.symbol)}>
           You can buy {toToken.symbol} on 1inch.
         </ExternalLink>
-      </Trans>
+      </span>
     ),
     [ErrorCode.TokenPoolExceeded]: (
-      <Trans>
+      <span>
         <p>{toToken.symbol} is required for collateral.</p>
         <p>
           Swap amount from {fromToken.symbol} to {toToken.symbol} exceeds {fromToken.symbol} acceptable amount. Reduce
@@ -1822,10 +1822,10 @@ export default function SwapBox(props) {
         <ExternalLink href={get1InchSwapUrl(chainId, fromToken.symbol, toToken.symbol)}>
           You can buy {toToken.symbol} on 1inch.
         </ExternalLink>
-      </Trans>
+      </span>
     ),
     [ErrorCode.TokenPoolExceededShorts]: (
-      <Trans>
+      <span>
         <p>{shortCollateralToken.symbol} is required for collateral.</p>
         <p>
           Swap amount from {fromToken.symbol} to {shortCollateralToken.symbol} exceeds {fromToken.symbol} acceptable
@@ -1835,25 +1835,25 @@ export default function SwapBox(props) {
         <ExternalLink href={get1InchSwapUrl(chainId, fromToken.symbol, shortCollateralToken.symbol)}>
           You can buy {shortCollateralToken.symbol} on 1inch.
         </ExternalLink>
-      </Trans>
+      </span>
     ),
     [ErrorCode.InsufficientCollateralIn]: (
-      <Trans>
+      <span>
         <p>{shortCollateralToken.symbol} is required for collateral.</p>
         <p>
           Swap amount from {fromToken.symbol} to {shortCollateralToken.symbol} exceeds {shortCollateralToken.symbol}{" "}
           available liquidity. Reduce the "Pay" size, or change the "Collateral In" token.
         </p>
-      </Trans>
+      </span>
     ),
     [ErrorCode.InsufficientProfitLiquidity]: (
-      <Trans>
+      <span>
         <p>{shortCollateralToken.symbol} is required for collateral.</p>
         <p>
           Short amount for {toToken.symbol} with {shortCollateralToken.symbol} exceeds potential profits liquidity.
           Reduce the "Short Position" size, or change the "Collateral In" token.
         </p>
-      </Trans>
+      </span>
     ),
   };
 
@@ -2064,7 +2064,7 @@ export default function SwapBox(props) {
               {isShort && (
                 <div className="Exchange-info-row">
                   <div className="Exchange-info-label">
-                    <Trans>Collateral In</Trans>
+                    <span>Collateral In</span>
                   </div>
 
                   <div className="align-right text-primary">
@@ -2082,7 +2082,7 @@ export default function SwapBox(props) {
               {isLong && (
                 <div className="Exchange-info-row fz-sm fw-400">
                   <div className="Exchange-info-label">
-                    <Trans>Collateral In</Trans>
+                    <span>Collateral In</span>
                   </div>
                   <div className="align-right text-primary">
                     <Tooltip
@@ -2090,16 +2090,16 @@ export default function SwapBox(props) {
                       handle="USD"
                       renderContent={() => (
                         <span className="SwapBox-collateral-tooltip-text">
-                          <Trans>
+                          <span>
                             A snapshot of the USD value of your {existingPosition?.collateralToken?.symbol} collateral
                             is taken when the position is opened.
-                          </Trans>
+                          </span>
                           <br />
                           <br />
-                          <Trans>
+                          <span>
                             When closing the position, you can select which token you would like to receive the profits
                             in.
-                          </Trans>
+                          </span>
                         </span>
                       )}
                     />
@@ -2108,7 +2108,7 @@ export default function SwapBox(props) {
               )}
               <div className="Exchange-info-row fz-sm fw-400">
                 <div className="Exchange-info-label">
-                  <Trans>Leverage</Trans>
+                  <span>Leverage</span>
                 </div>
                 <div className="align-right text-primary">
                   {hasExistingPosition && toAmount && toAmount.gt(0) && (
@@ -2124,7 +2124,7 @@ export default function SwapBox(props) {
               </div>
               <div className="Exchange-info-row fz-sm fw-400">
                 <div className="Exchange-info-label">
-                  <Trans>Entry Price</Trans>
+                  <span>Entry Price</span>
                 </div>
                 <div className="align-right text-primary">
                   {hasExistingPosition && toAmount && toAmount.gt(0) && (
@@ -2139,7 +2139,7 @@ export default function SwapBox(props) {
               </div>
               <div className="Exchange-info-row fz-sm fw-400">
                 <div className="Exchange-info-label">
-                  <Trans>Liq. Price</Trans>
+                  <span>Liq. Price</span>
                 </div>
                 <div className="align-right text-primary">
                   {hasExistingPosition && toAmount && toAmount.gt(0) && (
@@ -2168,7 +2168,7 @@ export default function SwapBox(props) {
                       }}
                       positionFee={positionFee}
                       swapFee={swapFees}
-                      titleText={swapFees && <Trans>{collateralToken.symbol} is required for collateral.</Trans>}
+                      titleText={swapFees && <span>{collateralToken.symbol} is required for collateral.</span>}
                     />
                   )}
                 </div>
@@ -2177,7 +2177,7 @@ export default function SwapBox(props) {
           )}
           {isStopOrder && (
             <div className="Exchange-swap-section Exchange-trigger-order-info fz-base fw-400 text-secondary">
-              <Trans>
+              <span>
                 Take-profit and stop-loss orders can be set after opening a position. <br />
                 <br />
                 There will be a "Close" button on each position row, clicking this will display the option to set
@@ -2185,7 +2185,7 @@ export default function SwapBox(props) {
                 <br />
                 For screenshots and more information, please see the {/* TODO: ADD LINK */}
                 <ExternalLink href="">docs</ExternalLink>.
-              </Trans>
+              </span>
             </div>
           )}
           <div className="Exchange-swap-button-container">{renderPrimaryButton()}</div>
@@ -2195,12 +2195,12 @@ export default function SwapBox(props) {
         {isSwap && (
           <div className="Exchange-swap-market-box App-box App-box-border">
             <div className="Exchange-swap-market-box-title">
-              <Trans>Swap</Trans>
+              <span>Swap</span>
             </div>
             {/* <div className="App-card-divider"></div> */}
             <div className="Exchange-info-row">
               <div className="Exchange-info-label">
-                <Trans>{fromToken.symbol} Price</Trans>
+                <span>{fromToken.symbol} Price</span>
               </div>
               <div className="align-right text-primary">
                 ${fromTokenInfo && formatAmount(fromTokenInfo.minPrice, USD_DECIMALS, 2, true)}
@@ -2208,7 +2208,7 @@ export default function SwapBox(props) {
             </div>
             <div className="Exchange-info-row">
               <div className="Exchange-info-label">
-                <Trans>{toToken.symbol} Price</Trans>
+                <span>{toToken.symbol} Price</span>
               </div>
               <div className="align-right text-primary">
                 ${toTokenInfo && formatAmount(toTokenInfo.maxPrice, USD_DECIMALS, 2, true)}
@@ -2216,7 +2216,7 @@ export default function SwapBox(props) {
             </div>
             <div className="Exchange-info-row">
               <div className="Exchange-info-label">
-                <Trans>Available Liquidity</Trans>
+                <span>Available Liquidity</span>
               </div>
 
               <div className="align-right al-swap">
@@ -2261,7 +2261,7 @@ export default function SwapBox(props) {
             {/* <div className="App-card-divider" /> */}
             <div className="Exchange-info-row">
               <div className="Exchange-info-label">
-                <Trans>Entry Price</Trans>
+                <span>Entry Price</span>
               </div>
               <div className="align-right text-primary">
                 <Tooltip
@@ -2270,7 +2270,7 @@ export default function SwapBox(props) {
                   renderContent={() => {
                     return (
                       <div>
-                        <Trans>
+                        <span>
                           The position will be opened at {formatAmount(entryMarkPrice, USD_DECIMALS, 2, true)} USD with
                           a max slippage of {parseFloat(savedSlippageAmount / 100.0).toFixed(2)}%.
                           <br />
@@ -2281,7 +2281,7 @@ export default function SwapBox(props) {
                           <br />
                           {/* TODO: ADD LINK DOCS */}
                           <ExternalLink href="">More Info</ExternalLink>
-                        </Trans>
+                        </span>
                       </div>
                     );
                   }}
@@ -2290,7 +2290,7 @@ export default function SwapBox(props) {
             </div>
             <div className="Exchange-info-row">
               <div className="Exchange-info-label">
-                <Trans>Exit Price</Trans>
+                <span>Exit Price</span>
               </div>
               <div className="align-right text-primary">
                 <Tooltip
@@ -2299,7 +2299,7 @@ export default function SwapBox(props) {
                   renderContent={() => {
                     return (
                       <div>
-                        <Trans>
+                        <span>
                           If you have an existing position, the position will be closed at{" "}
                           {formatAmount(entryMarkPrice, USD_DECIMALS, 2, true)} USD.
                           <br />
@@ -2308,7 +2308,7 @@ export default function SwapBox(props) {
                           <br />
                           <br />
                           <ExternalLink href="">More Info</ExternalLink>
-                        </Trans>
+                        </span>
                       </div>
                     );
                   }}
@@ -2317,7 +2317,7 @@ export default function SwapBox(props) {
             </div>
             <div className="Exchange-info-row">
               <div className="Exchange-info-label">
-                <Trans>Borrow Fee</Trans>
+                <span>Borrow Fee</span>
               </div>
               <div className="align-right text-primary">
                 <Tooltip
@@ -2334,10 +2334,10 @@ export default function SwapBox(props) {
                         )}
                         {!hasZeroBorrowFee && (
                           <div>
-                            <Trans>
+                            <span>
                               The borrow fee is calculated as (assets borrowed) / (total assets in pool) * 0.01% per
                               hour.
-                            </Trans>
+                            </span>
                             <br />
                             <br />
                             {isShort && t`You can change the "Collateral In" token above to find lower fees`}
@@ -2345,7 +2345,7 @@ export default function SwapBox(props) {
                         )}
                         <br />
                         <ExternalLink href="">
-                          <Trans>More Info</Trans>
+                          <span>More Info</span>
                         </ExternalLink>
                       </div>
                     );
@@ -2359,7 +2359,7 @@ export default function SwapBox(props) {
             {isShort && toTokenInfo.hasMaxAvailableShort && (
               <div className="Exchange-info-row">
                 <div className="Exchange-info-label">
-                  <Trans>Available Liquidity</Trans>
+                  <span>Available Liquidity</span>
                 </div>
                 <div className="align-right text-primary">
                   <Tooltip

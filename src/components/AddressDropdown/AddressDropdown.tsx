@@ -52,7 +52,7 @@ function AddressDropdown({ account, accountUrl, disconnectAccountAndCloseSetting
             >
               <img src={copy} alt="Copy user address" />
               <p className="text-secondary">
-                <Trans>Copy Address</Trans>
+                <span>Copy Address</span>
               </p>
             </div>
           </Menu.Item>
@@ -60,7 +60,7 @@ function AddressDropdown({ account, accountUrl, disconnectAccountAndCloseSetting
             <ExternalLink href={accountUrl} className="menu-item">
               <img src={externalLink} alt="Open address in explorer" />
               <p className="text-secondary">
-                <Trans>View in Explorer</Trans>
+                <span>View in Explorer</span>
               </p>
             </ExternalLink>
           </Menu.Item>
@@ -68,7 +68,7 @@ function AddressDropdown({ account, accountUrl, disconnectAccountAndCloseSetting
             <div className="menu-item" onClick={disconnectAccountAndCloseSettings}>
               <img src={disconnect} alt="Disconnect the wallet" />
               <p className="text-secondary">
-                <Trans>Disconnect</Trans>
+                <span>Disconnect</span>
               </p>
             </div>
           </Menu.Item>

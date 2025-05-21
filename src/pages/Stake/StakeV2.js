@@ -329,7 +329,7 @@ function UnstakeModal(props) {
         )}
         {burnAmount && burnAmount.gt(0) && rewardReductionBasisPoints && rewardReductionBasisPoints.gt(0) && (
           <div className="Modal-note">
-            <Trans>
+            <span>
               Unstaking will burn&nbsp;
               <ExternalLink className="display-inline" href="https://utxio.gitbook.io/utx/rewards">
                 {formatAmount(burnAmount, 18, 4, true)} Multiplier Points
@@ -338,7 +338,7 @@ function UnstakeModal(props) {
               {shouldShowReductionAmount && (
                 <span>Boost Percentage: -{formatAmount(rewardReductionBasisPoints, 2, 2)}%.</span>
               )}
-            </Trans>
+            </span>
           </div>
         )}
         <div className="Exchange-swap-button-container">
@@ -466,13 +466,13 @@ function VesterDepositModal(props) {
           <div className="VesterDepositModal-info-rows">
             <div className="Exchange-info-row">
               <div className="Exchange-info-label">
-                <Trans>Wallet</Trans>
+                <span>Wallet</span>
               </div>
               <div className="align-right">{formatAmount(balance, 18, 2, true)} esUTX</div>
             </div>
             <div className="Exchange-info-row">
               <div className="Exchange-info-label">
-                <Trans>Vault Capacity</Trans>
+                <span>Vault Capacity</span>
               </div>
               <div className="align-right">
                 <TooltipWithPortal
@@ -487,7 +487,7 @@ function VesterDepositModal(props) {
                     return (
                       <div>
                         <p className="text-white">
-                          <Trans>Vault Capacity for your Account:</Trans>
+                          <span>Vault Capacity for your Account:</span>
                         </p>
                         <StatsTooltipRow
                           showDollar={false}
@@ -507,7 +507,7 @@ function VesterDepositModal(props) {
             </div>
             <div className="Exchange-info-row">
               <div className="Exchange-info-label">
-                <Trans>Reserve Amount</Trans>
+                <span>Reserve Amount</span>
               </div>
               <div className="align-right">
                 <TooltipWithPortal
@@ -536,10 +536,10 @@ function VesterDepositModal(props) {
                         {amount && nextReserveAmount.gt(maxReserveAmount) && (
                           <>
                             <br />
-                            <Trans>
+                            <span>
                               You need a total of at least {formatAmount(nextReserveAmount, 18, 2, true)}{" "}
                               {stakeTokenLabel} to vest {formatAmount(amount, 18, 2, true)} esUTX.
-                            </Trans>
+                            </span>
                           </>
                         )}
                       </>
@@ -585,7 +585,7 @@ function VesterWithdrawModal(props) {
   return (
     <div className="StakeModal">
       <Modal isVisible={isVisible} setIsVisible={setIsVisible} label={title}>
-        <Trans>
+        <span>
           <div>
             This will withdraw and unreserve all tokens as well as pause vesting.
             <br />
@@ -597,7 +597,7 @@ function VesterWithdrawModal(props) {
             <br />
             <br />
           </div>
-        </Trans>
+        </span>
         <div className="Exchange-swap-button-container">
           <Button variant="primary-action" className="w-full" onClick={onClickPrimary} disabled={isWithdrawing}>
             {!isWithdrawing && "Confirm Withdraw"}
@@ -756,7 +756,7 @@ function CompoundModal(props) {
               setIsChecked={setShouldStakeMultiplierPoints}
               disabled={true}
             >
-              <Trans>Stake Multiplier Points</Trans>
+              <span>Stake Multiplier Points</span>
             </Checkbox>
             <div style={{ color: "var(--text-secondary" }}>
               {formatKeyAmount(processedData, "bnUtxInFeeUtx", 18, 2, true)} Points
@@ -765,12 +765,12 @@ function CompoundModal(props) {
           <div className="App-card-divider"></div>
           <div>
             <Checkbox isChecked={shouldClaimUtx} setIsChecked={setShouldClaimUtx} disabled={shouldStakeUtx}>
-              <Trans>Claim UTX Rewards</Trans>
+              <span>Claim UTX Rewards</span>
             </Checkbox>
           </div>
           <div>
             <Checkbox isChecked={shouldStakeUtx} setIsChecked={toggleShouldStakeUtx}>
-              <Trans>Stake UTX Rewards</Trans>
+              <span>Stake UTX Rewards</span>
             </Checkbox>
 
             <div style={{ color: "var(--text-secondary" }}>
@@ -781,12 +781,12 @@ function CompoundModal(props) {
           <div className="App-card-divider"></div>
           <div>
             <Checkbox isChecked={shouldClaimEsUtx} setIsChecked={setShouldClaimEsUtx} disabled={shouldStakeEsUtx}>
-              <Trans>Claim esUTX Rewards</Trans>
+              <span>Claim esUTX Rewards</span>
             </Checkbox>
           </div>
           <div>
             <Checkbox isChecked={shouldStakeEsUtx} setIsChecked={toggleShouldStakeEsUtx}>
-              <Trans>Stake esUTX Rewards</Trans>
+              <span>Stake esUTX Rewards</span>
             </Checkbox>
 
             <div style={{ color: "var(--text-secondary" }}>
@@ -797,14 +797,14 @@ function CompoundModal(props) {
           {/* <div className="App-card-divider"></div>
           <div>
             <Checkbox isChecked={shouldClaimWeth} setIsChecked={setShouldClaimWeth} disabled={shouldConvertWeth}>
-              <Trans>Claim {nativeTokenSymbol} Rewards</Trans>
+              <span>Claim {nativeTokenSymbol} Rewards</span>
             </Checkbox>
           </div>
           <div>
             <Checkbox isChecked={shouldConvertWeth} setIsChecked={toggleConvertWeth}>
-              <Trans>
+              <span>
                 Convert {wrappedTokenSymbol} to {nativeTokenSymbol}
-              </Trans>
+              </span>
             </Checkbox>
             <div style={{ color: "var(--text-secondary" }}>
               {formatKeyAmount(processedData, "totalNativeTokenRewards", 18, 4, true)} {nativeTokenSymbol} ($
@@ -908,7 +908,7 @@ function ClaimModal(props) {
         <div className="CompoundModal-menu">
           <div>
             <Checkbox isChecked={shouldClaimUtx} setIsChecked={setShouldClaimUtx}>
-              <Trans>Claim UTX Rewards</Trans>
+              <span>Claim UTX Rewards</span>
             </Checkbox>
             <div style={{ color: "var(--text-secondary" }}>
               {formatKeyAmount(processedData, "totalVesterRewards", 18, 4, true)} UTX ($
@@ -917,7 +917,7 @@ function ClaimModal(props) {
           </div>
           <div>
             <Checkbox isChecked={shouldClaimEsUtx} setIsChecked={setShouldClaimEsUtx}>
-              <Trans>Claim esUTX Rewards</Trans>
+              <span>Claim esUTX Rewards</span>
             </Checkbox>
 
             <div style={{ color: "var(--text-secondary" }}>
@@ -927,7 +927,7 @@ function ClaimModal(props) {
           </div>
           {/* <div>
             <Checkbox isChecked={shouldClaimWeth} setIsChecked={setShouldClaimWeth} disabled={shouldConvertWeth}>
-              <Trans>Claim {nativeTokenSymbol} Rewards</Trans>
+              <span>Claim {nativeTokenSymbol} Rewards</span>
             </Checkbox>
             <div style={{ color: "var(--text-secondary" }}>
               {formatKeyAmount(processedData, "totalNativeTokenRewards", 18, 4, true)} {nativeTokenSymbol} ($
@@ -936,9 +936,9 @@ function ClaimModal(props) {
           </div>
           <div>
             <Checkbox isChecked={shouldConvertWeth} setIsChecked={toggleConvertWeth}>
-              <Trans>
+              <span>
                 Convert {wrappedTokenSymbol} to {nativeTokenSymbol}
-              </Trans>
+              </span>
             </Checkbox>
           </div> */}
         </div>
@@ -1408,10 +1408,10 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
         position="right-bottom"
         renderContent={() => {
           return (
-            <Trans>
+            <span>
               Boost your rewards with Multiplier Points.&nbsp;
               <ExternalLink href="">More info</ExternalLink>.
-            </Trans>
+            </span>
           );
         }}
       />
@@ -1439,11 +1439,11 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
     const amountStr = [utxAmountStr, esUtxAmountStr, mpAmountStr, ulpStr].filter((s) => s).join(", ");
     earnMsg = (
       <div>
-        <Trans>
+        <span>
           You are earning {nativeTokenSymbol} rewards with {formatAmount(totalRewardTokensAndUlp, 18, 2, true)} tokens.
           <br />
           Tokens: {amountStr}.
-        </Trans>
+        </span>
       </div>
     );
   }
@@ -1564,13 +1564,13 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
         <div className="section-title-icon"></div>
         <div className="section-title-content">
           <div className="Page-title">
-            <Trans>Stake & Earn</Trans>
+            <span>Stake & Earn</span>
           </div>
           <div className="Page-description" style={{ color: "var(--text-secondary)" }}>
-            <Trans>
+            <span>
               Stake <ExternalLink href="https://utxio.gitbook.io/utx/tokenomics">UTX</ExternalLink> and{" "}
               <ExternalLink href="https://utxio.gitbook.io/utx/ulp">ULP</ExternalLink> to Earn Rewards.
-            </Trans>
+            </span>
           </div>
           {earnMsg && <div className="Page-description">{earnMsg}</div>}
         </div>
@@ -1587,7 +1587,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                 <div className="App-card-row-stake-wrapper">
                   <div className="App-card-row stake">
                     <div className="label">
-                      <Trans>UTX in Wallet</Trans>
+                      <span>UTX in Wallet</span>
                     </div>
                     <div>
                       {formatKeyAmount(processedData, "utxBalance", 18, 2, true)} UTX{" "}
@@ -1599,7 +1599,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                   </div>
                   <div className="App-card-row stake">
                     <div className="label">
-                      <Trans>UTX Staked</Trans>
+                      <span>UTX Staked</span>
                     </div>
                     <div>
                       {formatKeyAmount(processedData, "utxInStakedUtx", 18, 2, true)} UTX{" "}
@@ -1620,7 +1620,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                 <div className="App-card-row-stake-wrapper">
                   <div className="App-card-row stake">
                     <div className="label">
-                      <Trans>esUTX in Wallet</Trans>
+                      <span>esUTX in Wallet</span>
                     </div>
                     <div>
                       {formatKeyAmount(processedData, "esUtxBalance", 18, 2, true)} esUTX{" "}
@@ -1632,7 +1632,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                   </div>
                   <div className="App-card-row stake">
                     <div className="label">
-                      <Trans>esUTX Staked</Trans>
+                      <span>esUTX Staked</span>
                     </div>
                     <div>
                       {formatKeyAmount(processedData, "esUtxInStakedUtx", 18, 2, true)} esUTX{" "}
@@ -1653,7 +1653,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                 <div className="App-card-row-stake-wrapper">
                   <div className="App-card-row stake">
                     <div className="label">
-                      <Trans>ULP in Wallet</Trans>
+                      <span>ULP in Wallet</span>
                     </div>
                     <div>
                       {formatKeyAmount(processedData, "ulpBalance", ULP_DECIMALS, 2, true)} ULP{" "}
@@ -1665,7 +1665,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                   </div>
                   <div className="App-card-row stake">
                     <div className="label">
-                      <Trans>ULP Staked</Trans>
+                      <span>ULP Staked</span>
                     </div>
                     <div>
                       {formatKeyAmount(processedData, "ulpBalance", ULP_DECIMALS, 2, true)} ULP{" "}
@@ -1680,11 +1680,11 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
               <div style={{ marginBottom: "44px" }}></div>
               <div className="App-card-buttons left-side m-0">
                 <Button className="earn-btn" variant="secondary" to="/buy-utx">
-                  <Trans>Buy UTX</Trans>
+                  <span>Buy UTX</span>
                 </Button>
                 {active && (
                   <Button className="earn-btn transparent" variant="secondary" to="/begin_account_transfer">
-                    <Trans>Transfer Account</Trans>
+                    <span>Transfer Account</span>
                   </Button>
                 )}
               </div>
@@ -1692,7 +1692,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
           </div>
           <div className="App-card primary StakeV2-total-rewards-card">
             <div className="App-card-title">
-              <Trans>Your UltraX Rewards</Trans>
+              <span>Your UltraX Rewards</span>
             </div>
             <div className="App-card-content stake">
               <div className="App-card-reward-stake">
@@ -1805,17 +1805,17 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                 <div className="App-card-buttons left-side m-0">
                   {active && (
                     <Button variant="secondary earn-btn compound" onClick={() => setIsCompoundModalVisible(true)}>
-                      <Trans>Compound</Trans>
+                      <span>Compound</span>
                     </Button>
                   )}
                   {active && (
                     <Button variant="secondary earn-btn claim-all" onClick={() => setIsClaimModalVisible(true)}>
-                      <Trans>Claim</Trans>
+                      <span>Claim</span>
                     </Button>
                   )}
                   {!active && (
                     <Button variant="secondary earn-btn connect-wallet" onClick={() => connectWallet()}>
-                      <Trans>Connect Wallet</Trans>
+                      <span>Connect Wallet</span>
                     </Button>
                   )}
                 </div>
@@ -1829,7 +1829,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
             <div className="StakeV2-utx-card-container">
               <div>
                 <div className="App-card-title fw-600 text-primary">
-                  <Trans>Stake UTX</Trans>
+                  <span>Stake UTX</span>
                 </div>
                 <div className="text-secondary fz-base fw-400">Earn esUTX & U2U</div>
               </div>
@@ -1852,7 +1852,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                 className="App-card-row stake"
               >
                 <div className="label text-secondary fw-400 fz-base">
-                  <Trans>APR</Trans>
+                  <span>APR</span>
                 </div>
                 <div>
                   <Tooltip
@@ -1867,7 +1867,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
               </div>
               <div className="App-card-row stake">
                 <div className="label text-secondary fw-400 fz-base">
-                  <Trans>Rewards</Trans>
+                  <span>Rewards</span>
                 </div>
                 <div className="StakeV2-reward-text">
                   ${formatKeyAmount(processedData, "feeUtxTrackerRewardsUsd", USD_DECIMALS, 2, true)}
@@ -1900,7 +1900,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                 }}
               >
                 <div className="label text-secondary fw-400 fz-base">
-                  <Trans>UTX Staked</Trans>
+                  <span>UTX Staked</span>
                 </div>
                 <div style={{ display: "flex", flexDirection: "column" }}>
                   {formatKeyAmount(processedData, "utxInStakedUtx", 18, 2, true)} UTX{" "}
@@ -1928,7 +1928,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                 }}
               >
                 <div className="label text-secondary fw-400 fz-base">
-                  <Trans>Boost Percentage</Trans>
+                  <span>Boost Percentage</span>
                 </div>
                 <div>
                   <Tooltip
@@ -1937,14 +1937,14 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                     renderContent={() => {
                       return (
                         <div>
-                          <Trans>
+                          <span>
                             You are earning {formatAmount(processedData.boostBasisPoints, 2, 2, false)}% more{" "}
                             {nativeTokenSymbol} rewards using{" "}
                             {formatAmount(processedData.bnUtxInFeeUtx, 18, 4, 2, true)} Staked Multiplier Points.
-                          </Trans>
+                          </span>
                           <br />
                           <br />
-                          <Trans>Use the "Compound" button to stake your Multiplier Points.</Trans>
+                          <span>Use the "Compound" button to stake your Multiplier Points.</span>
                         </div>
                       );
                     }}
@@ -1966,17 +1966,17 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                     variant="primary-action"
                     onClick={() => connectWallet()}
                   >
-                    <Trans>Connect Wallet</Trans>
+                    <span>Connect Wallet</span>
                   </Button>
                 )}
                 {active && (
                   <Button variant="secondary earn-btn stake" onClick={() => showStakeUtxModal()}>
-                    <Trans>Stake</Trans>
+                    <span>Stake</span>
                   </Button>
                 )}
                 {active && (
                   <Button variant="secondary earn-btn unstake" onClick={() => showUnstakeUtxModal()}>
-                    <Trans>Unstake</Trans>
+                    <span>Unstake</span>
                   </Button>
                 )}
               </div>
@@ -1990,7 +1990,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                 <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
                   <div className="App-card-row stake">
                     <div className="label">
-                      <Trans>UTX Price</Trans>
+                      <span>UTX Price</span>
                     </div>
                     <div>
                       {!utxPrice && "..."}
@@ -1999,7 +1999,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                   </div>
                   <div className="App-card-row stake">
                     <div className="label ">
-                      <Trans>Total Staked</Trans>
+                      <span>Total Staked</span>
                     </div>
                     <div>
                       {!totalUtxStaked && "..."}
@@ -2015,7 +2015,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                   </div>
                   <div className="App-card-row stake">
                     <div className="label">
-                      <Trans>Total Supply</Trans>
+                      <span>Total Supply</span>
                     </div>
                     {!totalUtxSupply && "..."}
                     {totalUtxSupply && (
@@ -2053,7 +2053,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
             <div className="StakeV2-utx-card-container">
               <div>
                 <div className="App-card-title fw-600 text-primary">
-                  <Trans>Stake esUTX</Trans>
+                  <span>Stake esUTX</span>
                 </div>
                 <div className="text-secondary fz-base fw-400">Earn esUTX</div>
               </div>
@@ -2076,7 +2076,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                 className="App-card-row stake"
               >
                 <div className="label text-secondary fw-400 fz-base">
-                  <Trans>APR</Trans>
+                  <span>APR</span>
                 </div>
                 <div>
                   <Tooltip
@@ -2091,7 +2091,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
               </div>
               <div className="App-card-row stake">
                 <div className="label text-secondary fw-400 fz-base">
-                  <Trans>Rewards</Trans>
+                  <span>Rewards</span>
                 </div>
                 <div className="StakeV2-reward-text">
                   ${formatKeyAmount(processedData, "stakedUtxTrackerRewardsUsd", USD_DECIMALS, 2, true)}
@@ -2130,7 +2130,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                 }}
               >
                 <div className="label text-secondary fw-400 fz-base">
-                  <Trans>esUTX Staked</Trans>
+                  <span>esUTX Staked</span>
                 </div>
                 <div style={{ display: "flex", flexDirection: "column" }}>
                   {formatKeyAmount(processedData, "esUtxInStakedUtx", 18, 2, true)} esUTX{" "}
@@ -2158,7 +2158,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                 }}
               >
                 <div className="label text-secondary fw-400 fz-base">
-                  <Trans>Boost Percentage</Trans>
+                  <span>Boost Percentage</span>
                 </div>
                 <div>
                   <Tooltip
@@ -2167,14 +2167,14 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                     renderContent={() => {
                       return (
                         <div>
-                          <Trans>
+                          <span>
                             You are earning {formatAmount(processedData.boostBasisPoints, 2, 2, false)}% more{" "}
                             {nativeTokenSymbol} rewards using{" "}
                             {formatAmount(processedData.bnUtxInFeeUtx, 18, 4, 2, true)} Staked Multiplier Points.
-                          </Trans>
+                          </span>
                           <br />
                           <br />
-                          <Trans>Use the "Compound" button to stake your Multiplier Points.</Trans>
+                          <span>Use the "Compound" button to stake your Multiplier Points.</span>
                         </div>
                       );
                     }}
@@ -2196,17 +2196,17 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                     variant="primary-action"
                     onClick={() => connectWallet()}
                   >
-                    <Trans>Connect Wallet</Trans>
+                    <span>Connect Wallet</span>
                   </Button>
                 )}
                 {active && (
                   <Button variant="secondary earn-btn stake" onClick={() => showStakeEsUtxModal()}>
-                    <Trans>Stake</Trans>
+                    <span>Stake</span>
                   </Button>
                 )}
                 {active && (
                   <Button variant="secondary earn-btn unstake" onClick={() => showUnstakeEsUtxModal()}>
-                    <Trans>Unstake</Trans>
+                    <span>Unstake</span>
                   </Button>
                 )}
               </div>
@@ -2220,7 +2220,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                 <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
                   <div className="App-card-row stake">
                     <div className="label">
-                      <Trans>esUTX Price</Trans>
+                      <span>esUTX Price</span>
                     </div>
                     <div>
                       {!utxPrice && "..."}
@@ -2229,7 +2229,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                   </div>
                   <div className="App-card-row stake">
                     <div className="label ">
-                      <Trans>Total Staked</Trans>
+                      <span>Total Staked</span>
                     </div>
                     <div>
                       {!totalUtxStaked && "..."}
@@ -2245,7 +2245,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                   </div>
                   <div className="App-card-row stake">
                     <div className="label">
-                      <Trans>Total Supply</Trans>
+                      <span>Total Supply</span>
                     </div>
                     {!totalUtxSupply && "..."}
                     {totalUtxSupply && (
@@ -2283,7 +2283,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
             <div className="StakeV2-utx-card-container">
               <div>
                 <div className="App-card-title fw-600 text-primary">
-                  <Trans>Buy ULP</Trans>
+                  <span>Buy ULP</span>
                 </div>
                 <div className="text-secondary fz-base fw-400">Earn U2U</div>
               </div>
@@ -2306,7 +2306,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                 className="App-card-row stake"
               >
                 <div className="label text-secondary fw-400 fz-base">
-                  <Trans>APR</Trans>
+                  <span>APR</span>
                 </div>
                 <div>
                   <Tooltip
@@ -2335,7 +2335,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
               </div>
               <div className="App-card-row stake">
                 <div className="label text-secondary fw-400 fz-base">
-                  <Trans>Rewards</Trans>
+                  <span>Rewards</span>
                 </div>
                 <div className="StakeV2-reward-text">
                   ${formatKeyAmount(processedData, "totalUlpRewardsUsd", USD_DECIMALS, 2, true)}
@@ -2348,7 +2348,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                 }}
               >
                 <div className="label text-secondary fw-400 fz-base">
-                  <Trans>ULP Staked</Trans>
+                  <span>ULP Staked</span>
                 </div>
                 <div style={{ display: "flex", flexDirection: "column" }}>
                   {formatKeyAmount(processedData, "ulpBalance", ULP_DECIMALS, 2, true)} ULP{" "}
@@ -2376,7 +2376,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                 }}
               >
                 <div className="label text-secondary fw-400 fz-base">
-                  <Trans>Boost Percentage</Trans>
+                  <span>Boost Percentage</span>
                 </div>
                 <div>
                   <Tooltip
@@ -2385,14 +2385,14 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                     renderContent={() => {
                       return (
                         <div>
-                          <Trans>
+                          <span>
                             You are earning {formatAmount(processedData.boostBasisPoints, 2, 2, false)}% more{" "}
                             {nativeTokenSymbol} rewards using{" "}
                             {formatAmount(processedData.bnUtxInFeeUtx, 18, 4, 2, true)} Staked Multiplier Points.
-                          </Trans>
+                          </span>
                           <br />
                           <br />
-                          <Trans>Use the "Compound" button to stake your Multiplier Points.</Trans>
+                          <span>Use the "Compound" button to stake your Multiplier Points.</span>
                         </div>
                       );
                     }}
@@ -2415,7 +2415,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                     variant="primary-action"
                     onClick={() => connectWallet()}
                   >
-                    <Trans>Connect Wallet</Trans>
+                    <span>Connect Wallet</span>
                   </Button>
                 )}
                 {active && (
@@ -2434,7 +2434,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                 <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
                   <div className="App-card-row stake">
                     <div className="label">
-                      <Trans>ULP Price</Trans>
+                      <span>ULP Price</span>
                     </div>
                     <div>
                       {!utxPrice && "..."}
@@ -2443,7 +2443,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                   </div>
                   <div className="App-card-row stake">
                     <div className="label ">
-                      <Trans>Total Staked</Trans>
+                      <span>Total Staked</span>
                     </div>
                     <div>
                       {!totalUtxStaked && "..."}
@@ -2459,7 +2459,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                   </div>
                   <div className="App-card-row stake">
                     <div className="label">
-                      <Trans>Total Supply</Trans>
+                      <span>Total Supply</span>
                     </div>
                     {!totalUtxSupply && "..."}
                     {totalUtxSupply && (
@@ -2497,7 +2497,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
             <div className="StakeV2-utx-card-container">
               <div>
                 <div className="App-card-title fw-600 text-primary">
-                  <Trans>Stake U2U</Trans>
+                  <span>Stake U2U</span>
                 </div>
                 <div className="text-secondary fz-base fw-400">Earn esUTX & U2U</div>
               </div>
@@ -2520,7 +2520,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                 className="App-card-row stake"
               >
                 <div className="label text-secondary fw-400 fz-base">
-                  <Trans>APR</Trans>
+                  <span>APR</span>
                 </div>
                 <span className="StakeV2-apr-text">
                   {formatKeyAmount(processedData, "u2uAprTotalWithBoost", 2, 2, true)}%
@@ -2528,7 +2528,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
               </div>
               <div className="App-card-row stake">
                 <div className="label text-secondary fw-400 fz-base">
-                  <Trans>Rewards</Trans>
+                  <span>Rewards</span>
                 </div>
                 <div className="StakeV2-reward-text">
                   ${formatKeyAmount(processedData, "feeU2UTrackerRewardsUsd", USD_DECIMALS, 2, true)}
@@ -2561,7 +2561,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                 }}
               >
                 <div className="label text-secondary fw-400 fz-base">
-                  <Trans>U2U Staked</Trans>
+                  <span>U2U Staked</span>
                 </div>
                 <div style={{ display: "flex", flexDirection: "column" }}>
                   {formatKeyAmount(processedData, "u2uInStakedU2U", 18, 2, true)}
@@ -2589,7 +2589,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                 }}
               >
                 <div className="label text-secondary fw-400 fz-base">
-                  <Trans>Boost Percentage</Trans>
+                  <span>Boost Percentage</span>
                 </div>
                 <div>
                   <Tooltip
@@ -2598,14 +2598,14 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                     renderContent={() => {
                       return (
                         <div>
-                          <Trans>
+                          <span>
                             You are earning {formatAmount(processedData.boostBasisPoints, 2, 2, false)}% more{" "}
                             {nativeTokenSymbol} rewards using{" "}
                             {formatAmount(processedData.bnUtxInFeeUtx, 18, 4, 2, true)} Staked Multiplier Points.
-                          </Trans>
+                          </span>
                           <br />
                           <br />
-                          <Trans>Use the "Compound" button to stake your Multiplier Points.</Trans>
+                          <span>Use the "Compound" button to stake your Multiplier Points.</span>
                         </div>
                       );
                     }}
@@ -2627,17 +2627,17 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                     variant="primary-action"
                     onClick={() => connectWallet()}
                   >
-                    <Trans>Connect Wallet</Trans>
+                    <span>Connect Wallet</span>
                   </Button>
                 )}
                 {active && (
                   <Button variant="secondary earn-btn stake" onClick={() => showStakeEsU2UModal()}>
-                    <Trans>Stake</Trans>
+                    <span>Stake</span>
                   </Button>
                 )}
                 {active && (
                   <Button variant="secondary earn-btn unstake" onClick={() => showUnstakeU2UModal()}>
-                    <Trans>Unstake</Trans>
+                    <span>Unstake</span>
                   </Button>
                 )}
               </div>
@@ -2651,7 +2651,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                 <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
                   <div className="App-card-row stake">
                     <div className="label">
-                      <Trans>U2U Price</Trans>
+                      <span>U2U Price</span>
                     </div>
                     <div>
                       {!utxPrice && "..."}
@@ -2660,7 +2660,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                   </div>
                   <div className="App-card-row stake">
                     <div className="label ">
-                      <Trans>Total Staked</Trans>
+                      <span>Total Staked</span>
                     </div>
                     <div>
                       {!totalUtxStaked && "..."}
@@ -2676,7 +2676,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                   </div>
                   {/* <div className="App-card-row stake">
                     <div className="label">
-                      <Trans>Total Supply</Trans>
+                      <span>Total Supply</span>
                     </div>
                     {!totalUtxSupply && "..."}
                     {totalUtxSupply && (
@@ -2743,7 +2743,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
               >
                 <div>
                   <div className="App-card-title fw-600 text-primary">
-                    <Trans>UTX Vault</Trans>
+                    <span>UTX Vault</span>
                   </div>
                   <div className="text-secondary fz-base fw-400">esUTX to UTX</div>
                 </div>
@@ -2764,7 +2764,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                   className="App-card-row stake"
                 >
                   <div className="label text-secondary fw-400 fz-base">
-                    <Trans>Claimable</Trans>
+                    <span>Claimable</span>
                   </div>
                   <div>
                     <Tooltip
@@ -2772,10 +2772,10 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                       handle={`${formatKeyAmount(vestingData, "gmxVesterClaimable", 18, 4, true)} UTX`}
                       position="right-bottom"
                       renderContent={() => (
-                        <Trans>
+                        <span>
                           {formatKeyAmount(vestingData, "gmxVesterClaimable", 18, 4, true)} UTX tokens can be claimed,
                           use the options under the Total Rewards section to claim them.
-                        </Trans>
+                        </span>
                       )}
                     />
                   </div>
@@ -2787,7 +2787,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                   }}
                 >
                   <div className="label text-secondary fw-400 fz-base">
-                    <Trans>esUTX Staked</Trans>
+                    <span>esUTX Staked</span>
                   </div>
                   <div>
                     <Tooltip
@@ -2827,7 +2827,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                   className="App-card-row stake"
                 >
                   <div className="label text-secondary fw-400 fz-base">
-                    <Trans>Reserved</Trans>
+                    <span>Reserved</span>
                   </div>
                   <div>
                     {formatKeyAmount(vestingData, "gmxVesterPairAmount", 18, 2, true)} /{" "}
@@ -2841,7 +2841,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                   }}
                 >
                   <div className="label text-secondary fw-400 fz-base">
-                    <Trans>Vesting Status</Trans>
+                    <span>Vesting Status</span>
                   </div>
                   <div>
                     <Tooltip
@@ -2856,12 +2856,12 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                       renderContent={() => {
                         return (
                           <div>
-                            <Trans>
+                            <span>
                               {formatKeyAmount(vestingData, "gmxVesterClaimSum", 18, 4, true)} tokens have been
                               converted to UTX from the{" "}
                               {formatKeyAmount(vestingData, "gmxVesterVestedAmount", 18, 4, true)} esUTX deposited for
                               vesting.
-                            </Trans>
+                            </span>
                           </div>
                         );
                       }}
@@ -2883,7 +2883,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                       variant="primary-action"
                       onClick={() => connectWallet()}
                     >
-                      <Trans>Connect Wallet</Trans>
+                      <span>Connect Wallet</span>
                     </Button>
                   )}
                   {active && (
@@ -2894,7 +2894,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                       }}
                       onClick={() => showUtxVesterDepositModal()}
                     >
-                      <Trans>Deposit</Trans>
+                      <span>Deposit</span>
                     </Button>
                   )}
                   {active && (
@@ -2908,7 +2908,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                       variant="primary-action"
                       onClick={() => showUtxVesterWithdrawModal()}
                     >
-                      <Trans>Withdraw</Trans>
+                      <span>Withdraw</span>
                     </Button>
                   )}
                 </div>
@@ -2931,7 +2931,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
               >
                 <div>
                   <div className="App-card-title fw-600 text-primary">
-                    <Trans>ULP Vault</Trans>
+                    <span>ULP Vault</span>
                   </div>
                   <div className="text-secondary fz-base fw-400">esUTX to ULP</div>
                 </div>
@@ -2951,17 +2951,17 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                   }}
                 >
                   <div className="label text-secondary fw-400 fz-base">
-                    <Trans>Claimable</Trans>
+                    <span>Claimable</span>
                   </div>
                   <div>
                     <Tooltip
                       handle={`${formatKeyAmount(vestingData, "glpVesterClaimable", 18, 4, true)} UTX`}
                       position="right-bottom"
                       renderContent={() => (
-                        <Trans>
+                        <span>
                           {formatKeyAmount(vestingData, "glpVesterClaimable", 18, 4, true)} UTX tokens can be claimed,
                           use the options under the Total Rewards section to claim them.
-                        </Trans>
+                        </span>
                       )}
                     />
                   </div>
@@ -2974,7 +2974,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                   }}
                 >
                   <div className="label text-secondary fw-400 fz-base">
-                    <Trans>esUTX Staked</Trans>
+                    <span>esUTX Staked</span>
                   </div>
                   <div>{formatAmount(processedData.ulpBalance, 18, 2, true)} ULP</div>
                 </div>
@@ -2988,7 +2988,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                   }}
                 >
                   <div className="label text-secondary fw-400 fz-base">
-                    <Trans>Reserved</Trans>
+                    <span>Reserved</span>
                   </div>
                   <div>
                     {formatKeyAmount(vestingData, "glpVesterPairAmount", 18, 2, true)} /{" "}
@@ -3002,7 +3002,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                   }}
                 >
                   <div className="label text-secondary fw-400 fz-base">
-                    <Trans>Vesting Status</Trans>
+                    <span>Vesting Status</span>
                   </div>
                   <div>
                     <Tooltip
@@ -3017,12 +3017,12 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                       renderContent={() => {
                         return (
                           <div>
-                            <Trans>
+                            <span>
                               {formatKeyAmount(vestingData, "glpVesterClaimSum", 18, 4, true)} tokens have been
                               converted to UTX from the{" "}
                               {formatKeyAmount(vestingData, "glpVesterVestedAmount", 18, 4, true)} esUTX deposited for
                               vesting.
-                            </Trans>
+                            </span>
                           </div>
                         );
                       }}
@@ -3039,7 +3039,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                       variant="primary-action"
                       onClick={() => connectWallet()}
                     >
-                      <Trans>Connect Wallet</Trans>
+                      <span>Connect Wallet</span>
                     </Button>
                   )}
                   {active && (
@@ -3050,7 +3050,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                       variant="primary-action"
                       onClick={() => showUlpVesterDepositModal()}
                     >
-                      <Trans>Deposit</Trans>
+                      <span>Deposit</span>
                     </Button>
                   )}
                   {active && (
@@ -3064,7 +3064,7 @@ export default function StakeV2({ setPendingTxns, connectWallet }) {
                       variant="primary-action"
                       onClick={() => showUlpVesterWithdrawModal()}
                     >
-                      <Trans>Withdraw</Trans>
+                      <span>Withdraw</span>
                     </Button>
                   )}
                 </div>

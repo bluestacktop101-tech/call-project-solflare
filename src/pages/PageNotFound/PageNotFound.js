@@ -15,7 +15,7 @@ function PageNotFound() {
         <div className="page-not-found-container">
           <div className="page-not-found">
             <h2>
-              <Trans>Page not found</Trans>
+              <span>Page not found</span>
             </h2>
           </div>
         </div>

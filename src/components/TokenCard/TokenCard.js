@@ -157,7 +157,7 @@ export default function TokenCard({ showRedirectModal, redirectPopupTimestamp })
               color: "var(--text-read)",
             }}
           >
-            <Trans>UTX is the utility and governance token. Accrues 30% of the platform's generated fees.</Trans>
+            <span>UTX is the utility and governance token. Accrues 30% of the platform's generated fees.</span>
           </div>
 
           <div
@@ -204,7 +204,7 @@ export default function TokenCard({ showRedirectModal, redirectPopupTimestamp })
               </BuyLink>
             </div>
             {/* <ExternalLink href="https://utxio.gitbook.io/utx/tokenomics" className="default-btn read-more">
-              <Trans>Read more</Trans>
+              <span>Read more</span>
             </ExternalLink> */}
           </div>
         </div>
@@ -268,7 +268,7 @@ export default function TokenCard({ showRedirectModal, redirectPopupTimestamp })
               color: "var(--text-read)",
             }}
           >
-            <Trans>ULP is the liquidity provider token. Accrues 70% of the platform's generated fees.</Trans>
+            <span>ULP is the liquidity provider token. Accrues 70% of the platform's generated fees.</span>
           </div>
 
           <div
@@ -322,7 +322,7 @@ export default function TokenCard({ showRedirectModal, redirectPopupTimestamp })
               </BuyLink> */}
             </div>
             {/* <ExternalLink href="https://utxio.gitbook.io/utx/tokenomics" className="default-btn read-more">
-              <Trans>Read more</Trans>
+              <span>Read more</span>
             </ExternalLink> */}
           </div>
         </div>
@@ -333,19 +333,19 @@ export default function TokenCard({ showRedirectModal, redirectPopupTimestamp })
         </div>
         <div className="Home-token-card-option-info">
           <div className="Home-token-card-option-title">
-            <Trans>GLP is the liquidity provider token. Accrues 70% of the platform's generated fees.</Trans>
+            <span>GLP is the liquidity provider token. Accrues 70% of the platform's generated fees.</span>
           </div>
           <div className="Home-token-card-option-apr">
-            <Trans>Arbitrum APR:</Trans> <APRLabel chainId={ARBITRUM} label="glpAprTotal" key="ARBITRUM" />,{" "}
-            <Trans>Avalanche APR:</Trans> <APRLabel chainId={AVALANCHE} label="glpAprTotal" key="AVALANCHE" />
+            <span>Arbitrum APR:</span> <APRLabel chainId={ARBITRUM} label="glpAprTotal" key="ARBITRUM" />,{" "}
+            <span>Avalanche APR:</span> <APRLabel chainId={AVALANCHE} label="glpAprTotal" key="AVALANCHE" />
           </div>
           <div className="Home-token-card-option-action">
             <div className="buy">
               <BuyLink to="/buy-ulp" className="default-btn" network={ARBITRUM}>
-                <Trans>Buy on Arbitrum</Trans>
+                <span>Buy on Arbitrum</span>
               </BuyLink>
               <BuyLink to="/buy-ulp" className="default-btn" network={AVALANCHE}>
-                <Trans>Buy on Avalanche</Trans>
+                <span>Buy on Avalanche</span>
               </BuyLink>
             </div>
             <a
@@ -354,7 +354,7 @@ export default function TokenCard({ showRedirectModal, redirectPopupTimestamp })
               rel="noreferrer"
               className="default-btn read-more"
             >
-              <Trans>Read more</Trans>
+              <span>Read more</span>
             </a>
           </div>
         </div>

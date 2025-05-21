@@ -455,10 +455,10 @@ export default function Ecosystem() {
             <div className="section-title-icon" />
             <div className="section-title-content">
               <div className="Page-title">
-                <Trans>UTX Pages</Trans>
+                <span>UTX Pages</span>
               </div>
               <div className="Page-description">
-                <Trans>UTX ecosystem pages.</Trans>
+                <span>UTX ecosystem pages.</span>
               </div>
             </div>
           </div>
@@ -479,7 +479,7 @@ export default function Ecosystem() {
                   <div className="App-card-content">
                     <div className="App-card-row">
                       <div className="label">
-                        <Trans>Link</Trans>
+                        <span>Link</span>
                       </div>
                       <div>
                         <ExternalLink href={item.link}>{linkLabel}</ExternalLink>
@@ -487,7 +487,7 @@ export default function Ecosystem() {
                     </div>
                     <div className="App-card-row">
                       <div className="label">
-                        <Trans>About</Trans>
+                        <span>About</span>
                       </div>
                       <div>{item.about}</div>
                     </div>
@@ -498,14 +498,14 @@ export default function Ecosystem() {
           </div>
           <div className="Tab-title-section">
             <div className="Page-title">
-              <Trans>Community Projects</Trans>
+              <span>Community Projects</span>
             </div>
             <div className="Page-description">
-              <Trans>
+              <span>
                 Projects developed by the UTX community. <br />
                 Please exercise caution when interacting with any app, apps are fully maintained by community
                 developers.
-              </Trans>
+              </span>
             </div>
           </div>
           <div className="DashboardV2-projects">
@@ -525,7 +525,7 @@ export default function Ecosystem() {
                   <div className="App-card-content">
                     <div className="App-card-row">
                       <div className="label">
-                        <Trans>Link</Trans>
+                        <span>Link</span>
                       </div>
                       <div>
                         <ExternalLink href={item.link}>{linkLabel}</ExternalLink>
@@ -533,13 +533,13 @@ export default function Ecosystem() {
                     </div>
                     <div className="App-card-row">
                       <div className="label">
-                        <Trans>About</Trans>
+                        <span>About</span>
                       </div>
                       <div>{item.about}</div>
                     </div>
                     <div className="App-card-row">
                       <div className="label">
-                        <Trans>Creator</Trans>
+                        <span>Creator</span>
                       </div>
                       <div>
                         <ExternalLink href={item.creatorLink}>{item.creatorLabel}</ExternalLink>
@@ -552,10 +552,10 @@ export default function Ecosystem() {
           </div>
           <div className="Tab-title-section">
             <div className="Page-title">
-              <Trans>Dashboards</Trans>
+              <span>Dashboards</span>
             </div>
             <div className="Page-description">
-              <Trans>UTX dashboards and analytics.</Trans>
+              <span>UTX dashboards and analytics.</span>
             </div>
           </div>
           <div className="DashboardV2-projects">
@@ -576,7 +576,7 @@ export default function Ecosystem() {
                   <div className="App-card-content">
                     <div className="App-card-row">
                       <div className="label">
-                        <Trans>Link</Trans>
+                        <span>Link</span>
                       </div>
                       <div>
                         <ExternalLink href={item.link}>{linkLabel}</ExternalLink>
@@ -584,13 +584,13 @@ export default function Ecosystem() {
                     </div>
                     <div className="App-card-row">
                       <div className="label">
-                        <Trans>About</Trans>
+                        <span>About</span>
                       </div>
                       <div>{item.about}</div>
                     </div>
                     <div className="App-card-row">
                       <div className="label">
-                        <Trans>Creator</Trans>
+                        <span>Creator</span>
                       </div>
                       <div>
                         <ExternalLink href={item.creatorLink}>{item.creatorLabel}</ExternalLink>
@@ -603,10 +603,10 @@ export default function Ecosystem() {
           </div>
           <div className="Tab-title-section">
             <div className="Page-title">
-              <Trans>Partnerships and Integrations</Trans>
+              <span>Partnerships and Integrations</span>
             </div>
             <div className="Page-description">
-              <Trans>Projects integrated with UTX.</Trans>
+              <span>Projects integrated with UTX.</span>
             </div>
           </div>
           <div className="DashboardV2-projects">
@@ -626,7 +626,7 @@ export default function Ecosystem() {
                   <div className="App-card-content">
                     <div className="App-card-row">
                       <div className="label">
-                        <Trans>Link</Trans>
+                        <span>Link</span>
                       </div>
                       <div>
                         <ExternalLink href={item.link}>{linkLabel}</ExternalLink>
@@ -634,13 +634,13 @@ export default function Ecosystem() {
                     </div>
                     <div className="App-card-row">
                       <div className="label">
-                        <Trans>About</Trans>
+                        <span>About</span>
                       </div>
                       <div>{item.about}</div>
                     </div>
                     <div className="App-card-row">
                       <div className="label">
-                        <Trans>Announcement</Trans>
+                        <span>Announcement</span>
                       </div>
                       <div>
                         <ExternalLink href={item.announcementLink}>{item.announcementLabel}</ExternalLink>
@@ -653,10 +653,10 @@ export default function Ecosystem() {
           </div>
           <div className="Tab-title-section">
             <div className="Page-title">
-              <Trans>Telegram Groups</Trans>
+              <span>Telegram Groups</span>
             </div>
             <div className="Page-description">
-              <Trans>Community-led Telegram groups.</Trans>
+              <span>Community-led Telegram groups.</span>
             </div>
           </div>
           <div className="DashboardV2-projects">
@@ -669,7 +669,7 @@ export default function Ecosystem() {
                   <div className="App-card-content">
                     <div className="App-card-row">
                       <div className="label">
-                        <Trans>Link</Trans>
+                        <span>Link</span>
                       </div>
                       <div>
                         <ExternalLink href={item.link}>{linkLabel}</ExternalLink>
@@ -677,7 +677,7 @@ export default function Ecosystem() {
                     </div>
                     <div className="App-card-row">
                       <div className="label">
-                        <Trans>About</Trans>
+                        <span>About</span>
                       </div>
                       <div>{item.about}</div>
                     </div>

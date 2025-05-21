@@ -31,10 +31,10 @@ export default function BuyUTX() {
         <div className="section-title-block">
           <div className="section-title-content">
             <div className="Page-title">
-              <Trans>Buy UTX on {getChainName(chainId)}</Trans>
+              <span>Buy UTX on {getChainName(chainId)}</span>
             </div>
             <div className="Page-description fz-base fw-400 text-secondary">
-              <Trans>Choose to buy from decentralized or centralized exchanges.</Trans>
+              <span>Choose to buy from decentralized or centralized exchanges.</span>
             </div>
           </div>
         </div>
@@ -55,7 +55,7 @@ function DecentralisedExchanges({ chainId, externalLinks }) {
       <div className="App-card-content">
         <div className="exchange-info-group">
           <div className="BuyUTXULP-description fz-base fw-400 text-secondary">
-            <Trans>Buy from Spooky:</Trans>
+            <span>Buy from Spooky:</span>
           </div>
           <div className="buttons-group col-1">
             <Button
@@ -71,7 +71,7 @@ function DecentralisedExchanges({ chainId, externalLinks }) {
 
         <div className="exchange-info-group">
           <div className="BuyUTXULP-description fz-base fw-400 text-secondary">
-            <Trans>Buy UTX using Decentralized Exchange Aggregators:</Trans>
+            <span>Buy UTX using Decentralized Exchange Aggregators:</span>
           </div>
           <div className="buttons-group">
             {DECENTRALISED_AGGRIGATORS.filter((e) => chainId in e.links).map((exchange) => {
@@ -93,7 +93,7 @@ function DecentralisedExchanges({ chainId, externalLinks }) {
         </div>
         <div className="exchange-info-group">
           <div className="BuyUTXULP-description fz-base fw-400 text-secondary">
-            <Trans>Buy UTX from Cross-chain Swap:</Trans>
+            <span>Buy UTX from Cross-chain Swap:</span>
           </div>
           <div className="buttons-group">
             {GMX_FROM_ANY_NETWORKS.filter((e) => chainId in e.links).map((exchange) => {
@@ -116,7 +116,7 @@ function DecentralisedExchanges({ chainId, externalLinks }) {
         {isArbitrum && (
           <div className="exchange-info-group">
             <div className="BuyUTXULP-description fz-base fw-400 text-secondary">
-              <Trans>UTX bonds can be bought on Bond Protocol with a discount and a small vesting period:</Trans>
+              <span>UTX bonds can be bought on Bond Protocol with a discount and a small vesting period:</span>
             </div>
             <div className="buttons-group col-1">
               <Button
@@ -141,7 +141,7 @@ function CentralisedExchanges({ chainId }) {
       <div className="App-card-content">
         <div className="exchange-info-group">
           <div className="BuyUTXULP-description fz-base fw-400 text-secondary">
-            <Trans>Buy UTX from centralized exchanges:</Trans>
+            <span>Buy UTX from centralized exchanges:</span>
           </div>
           <div className="buttons-group">
             {CENTRALISED_EXCHANGES.filter((e) => chainId in e.links).map((exchange) => {
@@ -164,7 +164,7 @@ function CentralisedExchanges({ chainId }) {
 
         <div className="exchange-info-group">
           <div className="BuyUTXULP-description fz-base fw-400 text-secondary">
-            <Trans>Buy UTX using FIAT gateways:</Trans>
+            <span>Buy UTX using FIAT gateways:</span>
           </div>
           <div className="buttons-group col-2">
             {FIAT_GATEWAYS.filter((e) => chainId in e.links).map((exchange) => {

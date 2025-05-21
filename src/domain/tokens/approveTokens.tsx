@@ -42,9 +42,9 @@ export function approveTokens({
       const txUrl = getExplorerUrl(chainId) + "tx/" + res.hash;
       helperToast.success(
         <div>
-          <Trans>
+          <span>
             Approval submitted! <ExternalLink href={txUrl}>View status.</ExternalLink>
-          </Trans>
+          </span>
           <br />
         </div>
       );
@@ -71,12 +71,12 @@ export function approveTokens({
       ) {
         failMsg = (
           <div>
-            <Trans>
+            <span>
               There is not enough ETH in your account on Arbitrum to send this transaction.
               <br />
               <br />
               <ExternalLink href="https://arbitrum.io/bridge-tutorial/">Bridge ETH to Arbitrum</ExternalLink>
-            </Trans>
+            </span>
           </div>
         );
       } else if (e.message?.includes("User denied transaction signature")) {

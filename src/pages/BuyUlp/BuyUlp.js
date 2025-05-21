@@ -20,7 +20,7 @@ export default function BuyUlp(props) {
       <div className="section-title-block">
         <div className="section-title-content">
           <div className="Page-title fz-xl fw-600 text-primary">
-            <Trans>Buy&Sell ULP</Trans>
+            <span>Buy&Sell ULP</span>
           </div>
           <div className="Page-description fz-base fw-400">
             Choose to buy from decentralized or centralized exchanges.

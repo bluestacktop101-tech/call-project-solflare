@@ -55,14 +55,14 @@ export default function UTXAprTooltip({ processedData, nativeTokenSymbol }: Prop
           <br />
           {renderEscrowedUTXApr(processedData)}
           <br />
-          <Trans>The Boosted APR is from your staked Multiplier Points.</Trans>
+          <span>The Boosted APR is from your staked Multiplier Points.</span>
         </div>
       ) : (
         renderEscrowedUTXApr(processedData)
       )}
       <div>
         <br />
-        <Trans>APRs are updated weekly on Wednesday and will depend on the fees collected for the week.</Trans>
+        <span>APRs are updated weekly on Wednesday and will depend on the fees collected for the week.</span>
       </div>
     </>
   );

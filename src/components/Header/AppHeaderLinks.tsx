@@ -40,7 +40,7 @@ export function AppHeaderLinks({
       )}
       <div className="App-header-link-container">
         <HeaderLink to="/trade" redirectPopupTimestamp={redirectPopupTimestamp} showRedirectModal={showRedirectModal}>
-          <Trans>Trade</Trans>
+          <span>Trade</span>
         </HeaderLink>
       </div>
       <div className="App-header-link-container">
@@ -49,17 +49,17 @@ export function AppHeaderLinks({
           redirectPopupTimestamp={redirectPopupTimestamp}
           showRedirectModal={showRedirectModal}
         >
-          <Trans>Dashboard</Trans>
+          <span>Dashboard</span>
         </HeaderLink>
       </div>
       <div className="App-header-link-container">
         <HeaderLink to="/earn" redirectPopupTimestamp={redirectPopupTimestamp} showRedirectModal={showRedirectModal}>
-          <Trans>Earn</Trans>
+          <span>Earn</span>
         </HeaderLink>
       </div>
       <div className="App-header-link-container">
         <HeaderLink to="/buy" redirectPopupTimestamp={redirectPopupTimestamp} showRedirectModal={showRedirectModal}>
-          <Trans>Buy</Trans>
+          <span>Buy</span>
         </HeaderLink>
       </div>
       <div className="App-header-link-container">

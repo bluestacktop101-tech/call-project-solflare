@@ -122,7 +122,7 @@ function DesktopDropdown({ setActiveModal, selectorLabel, networkOptions, onNetw
         </Menu.Button>
         <Menu.Items as="div" className="menu-items network-dropdown-items">
           <div className="dropdown-label fz-sm fw-500 text-secondary">
-            <Trans>Networks</Trans>
+            <span>Networks</span>
           </div>
           <div className="network-dropdown-list">
             <NetworkMenuItems
@@ -139,7 +139,7 @@ function DesktopDropdown({ setActiveModal, selectorLabel, networkOptions, onNetw
                   <img className="network-dropdown-icon" src={settingsIcon} alt="" />
                 </div>
                 <span className="network-dropdown-item-label">
-                  <Trans>Settings</Trans>
+                  <span>Settings</span>
                 </span>
               </div>
             </div>
@@ -154,7 +154,7 @@ function DesktopDropdown({ setActiveModal, selectorLabel, networkOptions, onNetw
                   <img className="network-dropdown-icon" src={language24Icon} alt="" />
                 </div>
                 <span className="network-dropdown-item-label">
-                  <Trans>Language</Trans>
+                  <span>Language</span>
                 </span>
               </div>
             </div>
@@ -204,7 +204,7 @@ function NetworkModalContent({ networkOptions, onNetworkSelect, selectorLabel, s
             color: "var(--text-secondary)",
           }}
         >
-          <Trans>Networks</Trans>
+          <span>Networks</span>
         </span>
 
         {networkOptions.map((network) => {
@@ -223,7 +223,7 @@ function NetworkModalContent({ networkOptions, onNetworkSelect, selectorLabel, s
           );
         })}
         {/* <span className="network-dropdown-label more-options">
-          <Trans>More Options</Trans>
+          <span>More Options</span>
         </span> */}
         {/* <div
           className="network-option"
@@ -246,7 +246,7 @@ function NetworkModalContent({ networkOptions, onNetworkSelect, selectorLabel, s
           <div className="menu-item-group">
             <img className="network-option-img" src={settingsIcon} alt="" />
             <span className="network-option-img-label">
-              <Trans>Settings</Trans>
+              <span>Settings</span>
             </span>
           </div>
         </div> */}

@@ -26,17 +26,17 @@ export function RedirectPopupModal({
       setIsVisible={setRedirectModalVisible}
       label={t`Launch App`}
     >
-      <Trans>You are leaving U2U.io and will be redirected to a third party, independent website.</Trans>
+      <span>You are leaving U2U.io and will be redirected to a third party, independent website.</span>
       <br />
       <br />
-      <Trans>
+      <span>
         The website is a community deployed and maintained instance of the open source{" "}
         <ExternalLink href="https://gitlab.com/ultra-derivative/ultrax-web-app">U2U front end</ExternalLink>, hosted and
         served on the distributed, peer-to-peer <ExternalLink href="https://ipfs.io/">IPFS network</ExternalLink>.
-      </Trans>
+      </span>
       <br />
       <br />
-      <Trans>
+      <span>
         Alternative links can be found in the{" "}
         <ExternalLink href="https://docs.uniultra.xyz/u2u-whitepaper/">docs</ExternalLink>.
         <br />
@@ -47,14 +47,14 @@ export function RedirectPopupModal({
         and <ExternalLink href="https://utx.io/#/referral-terms">Referral T&Cs</ExternalLink>.
         <br />
         <br />
-      </Trans>
+      </span>
       <div className="mb-sm">
         <Checkbox isChecked={shouldHideRedirectModal} setIsChecked={setShouldHideRedirectModal}>
-          <Trans>Don't show this message again for 30 days.</Trans>
+          <span>Don't show this message again for 30 days.</span>
         </Checkbox>
       </div>
       <Button variant="primary-action" className="w-full" to={appRedirectUrl} onClick={onClickAgree}>
-        <Trans>Agree</Trans>
+        <span>Agree</span>
       </Button>
     </Modal>
   );

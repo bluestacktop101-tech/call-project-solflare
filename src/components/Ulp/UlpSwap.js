@@ -733,7 +733,7 @@ export default function UlpSwap(props) {
               }}
             >
               <div className="label fz-base fw-400 text-secondary">
-                <Trans>ULP Price</Trans>
+                <span>ULP Price</span>
               </div>
               <div
                 className="value fw-600 text-primary"
@@ -752,7 +752,7 @@ export default function UlpSwap(props) {
               }}
             >
               <div className="label fz-base fw-400 text-secondary">
-                <Trans>Total Supply</Trans>
+                <span>Total Supply</span>
               </div>
               <div
                 className="value fw-600 text-primary"
@@ -760,7 +760,7 @@ export default function UlpSwap(props) {
                   fontSize: "1.8rem",
                 }}
               >
-                <Trans>{formatAmount(ulpSupply, ULP_DECIMALS, 4, true)} ULP</Trans>
+                <span>{formatAmount(ulpSupply, ULP_DECIMALS, 4, true)} ULP</span>
               </div>
             </div>
           </div>
@@ -782,7 +782,7 @@ export default function UlpSwap(props) {
                 }}
               >
                 <div className="label fz-base fw-400 text-secondary">
-                  <Trans>Reserved</Trans>
+                  <span>Reserved</span>
                 </div>
                 <div
                   className="value fw-600 text-primary"
@@ -801,7 +801,7 @@ export default function UlpSwap(props) {
               }}
             >
               <div className="label fz-base fw-400 text-secondary">
-                <Trans>APR</Trans>
+                <span>APR</span>
               </div>
               <div
                 className="value fw-600 text-warning "
@@ -819,7 +819,7 @@ export default function UlpSwap(props) {
               }}
             >
               <div className="label fz-base fw-400 text-secondary">
-                <Trans>Wallet</Trans>
+                <span>Wallet</span>
               </div>
               <div
                 className="value fw-600 text-primary"
@@ -837,7 +837,7 @@ export default function UlpSwap(props) {
               }}
             >
               <div className="label fz-base fw-400 text-secondary">
-                <Trans>Staked</Trans>
+                <span>Staked</span>
               </div>
               <div
                 className="value fw-600 text-primary"
@@ -995,14 +995,14 @@ export default function UlpSwap(props) {
                         if (!feeBasisPoints) {
                           return (
                             <div className="text-white">
-                              <Trans>Fees will be shown once you have entered an amount in the order form.</Trans>
+                              <span>Fees will be shown once you have entered an amount in the order form.</span>
                             </div>
                           );
                         }
                         return (
                           <div className="text-white">
-                            {isFeesHigh && <Trans>To reduce fees, select a different asset to pay with.</Trans>}
-                            <Trans>Check the "Save on Fees" section below to get the lowest fee percentages.</Trans>
+                            {isFeesHigh && <span>To reduce fees, select a different asset to pay with.</span>}
+                            <span>Check the "Save on Fees" section below to get the lowest fee percentages.</span>
                           </div>
                         );
                       }}
@@ -1016,14 +1016,14 @@ export default function UlpSwap(props) {
                         if (!feeBasisPoints) {
                           return (
                             <div className="text-white">
-                              <Trans>Fees will be shown once you have entered an amount in the order form.</Trans>
+                              <span>Fees will be shown once you have entered an amount in the order form.</span>
                             </div>
                           );
                         }
                         return (
                           <div className="text-white">
-                            {isFeesHigh && <Trans>To reduce fees, select a different asset to receive.</Trans>}
-                            <Trans>Check the "Save on Fees" section below to get the lowest fee percentages.</Trans>
+                            {isFeesHigh && <span>To reduce fees, select a different asset to receive.</span>}
+                            <span>Check the "Save on Fees" section below to get the lowest fee percentages.</span>
                           </div>
                         );
                       }}
@@ -1047,22 +1047,22 @@ export default function UlpSwap(props) {
       </div>
       <div className="Tab-title-section">
         <div className="Page-title fz-xl fw-600 text-primary">
-          <Trans>Fee Compare</Trans>
+          <span>Fee Compare</span>
         </div>
         {isBuying && (
           <div className="Page-description">
-            <Trans>
+            <span>
               Fees may vary depending on which asset you use to buy ULP <br />
               Enter the amount of ULP you want to purchase in the order form, then check here to compare fees.
-            </Trans>
+            </span>
           </div>
         )}
         {!isBuying && (
           <div className="Page-description">
-            <Trans>
+            <span>
               Fees may vary depending on which asset you sell ULP for. <br />
               Enter the amount of ULP you want to redeem in the order form, then check here to compare fees.
-            </Trans>
+            </span>
           </div>
         )}
       </div>
@@ -1072,10 +1072,10 @@ export default function UlpSwap(props) {
           <thead>
             <tr>
               <th className="fz-sm fw-400 text-secondary">
-                <Trans>Token</Trans>
+                <span>Token</span>
               </th>
               <th className="fz-sm fw-400 text-secondary">
-                <Trans>Price</Trans>
+                <span>Price</span>
               </th>
               <th className="fz-sm fw-400 text-secondary">
                 {isBuying ? (
@@ -1085,7 +1085,7 @@ export default function UlpSwap(props) {
                     position="right-bottom text-none"
                     renderContent={() => (
                       <p className="text-white">
-                        <Trans>Available amount to deposit into ULP.</Trans>
+                        <span>Available amount to deposit into ULP.</span>
                       </p>
                     )}
                   />
@@ -1097,9 +1097,9 @@ export default function UlpSwap(props) {
                     renderContent={() => {
                       return (
                         <p className="text-white">
-                          <Trans>
+                          <span>
                             Available amount to withdraw from ULP. Funds not utilized by current open positions.
-                          </Trans>
+                          </span>
                         </p>
                       );
                     }}
@@ -1107,7 +1107,7 @@ export default function UlpSwap(props) {
                 )}
               </th>
               <th className="fz-sm fw-400 text-secondary">
-                <Trans>Wallet</Trans>
+                <span>Wallet</span>
               </th>
               <th className="fz-sm fw-400 text-secondary">
                 <Tooltip
@@ -1117,7 +1117,7 @@ export default function UlpSwap(props) {
                   renderContent={() => {
                     return (
                       <div className="text-white">
-                        <Trans>Fees will be shown once you have entered an amount in the order form.</Trans>
+                        <span>Fees will be shown once you have entered an amount in the order form.</span>
                       </div>
                     );
                   }}
@@ -1188,16 +1188,16 @@ export default function UlpSwap(props) {
                         position="right-bottom"
                         renderContent={() => (
                           <div className="text-white">
-                            <Trans>
+                            <span>
                               Max pool capacity reached for {tokenInfo.symbol}
                               <br />
                               <br />
                               Please mint ULP using another token
-                            </Trans>
+                            </span>
                             <br />
                             <p>
                               <ExternalLink href={swapUrl}>
-                                <Trans> Swap {tokenInfo.symbol} on 1inch</Trans>
+                                <span> Swap {tokenInfo.symbol} on 1inch</span>
                               </ExternalLink>
                             </p>
                           </div>
@@ -1354,9 +1354,9 @@ export default function UlpSwap(props) {
                       handle="0.0"
                       position="right-bottom"
                       renderContent={() => (
-                        <Trans>
+                        <span>
                           Max pool capacity reached for {tokenInfo.symbol}. Please mint ULP using another token
-                        </Trans>
+                        </span>
                       )}
                     />
                   );
@@ -1408,7 +1408,7 @@ export default function UlpSwap(props) {
                     }}
                   >
                     <div className="label fz-base fw-400 text-secondary">
-                      <Trans>Price</Trans>
+                      <span>Price</span>
                     </div>
                     <div>${formatKeyAmount(tokenInfo, "minPrice", USD_DECIMALS, 2, true)}</div>
                   </div>
@@ -1422,7 +1422,7 @@ export default function UlpSwap(props) {
                         className="label  fz-base fw-400 text-secondary"
                         renderContent={() => (
                           <p className="text-white">
-                            <Trans>Available amount to deposit into ULP.</Trans>
+                            <span>Available amount to deposit into ULP.</span>
                           </p>
                         )}
                       />
@@ -1448,9 +1448,9 @@ export default function UlpSwap(props) {
                           renderContent={() => {
                             return (
                               <p className="text-white">
-                                <Trans>
+                                <span>
                                   Available amount to withdraw from ULP. Funds not utilized by current open positions.
-                                </Trans>
+                                </span>
                               </p>
                             );
                           }}
@@ -1478,7 +1478,7 @@ export default function UlpSwap(props) {
                     }}
                   >
                     <div className="label fz-base fw-400 text-secondary">
-                      <Trans>Pool</Trans>
+                      <span>Pool</span>
                     </div>
                     <div>
                       {!isBuying
@@ -1499,7 +1499,7 @@ export default function UlpSwap(props) {
                     }}
                   >
                     <div className="label fz-base fw-400 text-secondary">
-                      <Trans>Balance</Trans>
+                      <span>Balance</span>
                     </div>
                     <div>
                       {formatKeyAmount(tokenInfo, "balance", tokenInfo.decimals, 2, true)} {tokenInfo.symbol} ($
@@ -1525,7 +1525,7 @@ export default function UlpSwap(props) {
                         variant="secondary"
                         onClick={() => selectToken(token)}
                       >
-                        <Trans>Buy with {token.symbol}</Trans>
+                        <span>Buy with {token.symbol}</span>
                       </Button>
                     )}
                     {!isBuying && (
@@ -1540,7 +1540,7 @@ export default function UlpSwap(props) {
                         variant="secondary"
                         onClick={() => selectToken(token)}
                       >
-                        <Trans>Sell for {token.symbol}</Trans>
+                        <span>Sell for {token.symbol}</span>
                       </Button>
                     )}
                   </div>

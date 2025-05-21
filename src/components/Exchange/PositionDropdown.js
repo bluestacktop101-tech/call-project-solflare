@@ -20,7 +20,7 @@ function PositionDropdown({ handleEditCollateral, handleShare, handleMarketSelec
             <div className="menu-item" onClick={handleEditCollateral}>
               <AiOutlineEdit fontSize={16} />
               <p>
-                <Trans>Edit Collateral</Trans>
+                <span>Edit Collateral</span>
               </p>
             </div>
           </Menu.Item>
@@ -28,7 +28,7 @@ function PositionDropdown({ handleEditCollateral, handleShare, handleMarketSelec
             <div className="menu-item" onClick={handleMarketSelect}>
               <BiSelectMultiple fontSize={16} />
               <p>
-                <Trans>Select Market</Trans>
+                <span>Select Market</span>
               </p>
             </div>
           </Menu.Item>
@@ -36,7 +36,7 @@ function PositionDropdown({ handleEditCollateral, handleShare, handleMarketSelec
             <div className="menu-item" onClick={handleShare}>
               <RiShareBoxFill fontSize={16} />
               <p>
-                <Trans>Share Position</Trans>
+                <span>Share Position</span>
               </p>
             </div>
           </Menu.Item>

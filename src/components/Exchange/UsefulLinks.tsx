@@ -11,26 +11,26 @@ export default function UsefulLinks({ className }) {
   return (
     <div className={classNames}>
       <div className="Exchange-swap-market-box-title">
-        <Trans>Useful Links</Trans>
+        <span>Useful Links</span>
       </div>
       <div className="Exchange-info-row">
         <div className="Exchange-info-label-button">
           <ExternalLink href="" className="text-accent fz-sm fw-400">
-            <Trans>Trading guide</Trans>
+            <span>Trading guide</span>
           </ExternalLink>
         </div>
       </div>
       <div className="Exchange-info-row">
         <div className="Exchange-info-label-button">
           <ExternalLink href={""} className="text-accent fz-sm fw-400">
-            <Trans>Leaderboard</Trans>
+            <span>Leaderboard</span>
           </ExternalLink>
         </div>
       </div>
       <div className="Exchange-info-row">
         <div className="Exchange-info-label-button">
           <ExternalLink href="" className="text-accent fz-sm fw-400">
-            <Trans>Speed up page loading</Trans>
+            <span>Speed up page loading</span>
           </ExternalLink>
         </div>
       </div>

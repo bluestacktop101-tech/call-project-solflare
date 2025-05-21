@@ -15,10 +15,10 @@ function Jobs() {
           <div className="section-title-icon" />
           <div className="section-title-content">
             <div className="Page-title">
-              <Trans>Jobs</Trans>
+              <span>Jobs</span>
             </div>
             <div className="Page-description">
-              <Trans>Job openings at UTX.</Trans>
+              <span>Job openings at UTX.</span>
             </div>
           </div>
         </div>
@@ -36,10 +36,10 @@ function NoJob() {
     <Card title={t`No open positions at UTX currently`}>
       <div className="body-para">
         <p className="subheading">
-          <Trans>
+          <span>
             UTX is not actively looking for new hires at the moment. However, if you think you can contribute to the
             project, please email <ExternalLink href="mailto:jobs@utx.io">jobs@utx.io</ExternalLink>.
-          </Trans>
+          </span>
         </p>
       </div>
     </Card>

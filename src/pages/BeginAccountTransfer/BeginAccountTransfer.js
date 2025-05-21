@@ -228,16 +228,16 @@ export default function BeginAccountTransfer(props) {
         setIsVisible={setIsTransferSubmittedModalVisible}
         label={t`Transfer Submitted`}
       >
-        <Trans>Your transfer has been initiated.</Trans>
+        <span>Your transfer has been initiated.</span>
         <br />
         <br />
         <Link className="App-cta" to={completeTransferLink}>
-          <Trans>Continue</Trans>
+          <span>Continue</span>
         </Link>
       </Modal>
       <div className="Page-title-section">
         <div className="Page-title">
-          <Trans>Transfer Account</Trans>
+          <span>Transfer Account</span>
         </div>
         <div className="Page-description">
           <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
@@ -255,9 +255,9 @@ export default function BeginAccountTransfer(props) {
         </div>
         {hasPendingReceiver && (
           <div className="Page-description">
-            <Trans>
+            <span>
               You have a <Link to={pendingTransferLink}>pending transfer</Link> to {pendingReceiver}.
-            </Trans>
+            </span>
           </div>
         )}
       </div>
@@ -265,7 +265,7 @@ export default function BeginAccountTransfer(props) {
         <div className="input-form">
           <div className="input-row">
             <label className="input-label">
-              <Trans>Receiver Address</Trans>
+              <span>Receiver Address</span>
             </label>
             <div>
               <input
@@ -278,16 +278,16 @@ export default function BeginAccountTransfer(props) {
           </div>
           <div className="BeginAccountTransfer-validations">
             <ValidationRow isValid={!hasVestedUtx}>
-              <Trans>Sender has withdrawn all tokens from UTX Vesting Vault</Trans>
+              <span>Sender has withdrawn all tokens from UTX Vesting Vault</span>
             </ValidationRow>
             <ValidationRow isValid={!hasVestedUlp}>
-              <Trans>Sender has withdrawn all tokens from ULP Vesting Vault</Trans>
+              <span>Sender has withdrawn all tokens from ULP Vesting Vault</span>
             </ValidationRow>
             <ValidationRow isValid={!hasStakedUtx}>
-              <Trans>Receiver has not staked UTX tokens before</Trans>
+              <span>Receiver has not staked UTX tokens before</span>
             </ValidationRow>
             <ValidationRow isValid={!hasStakedUlp}>
-              <Trans>Receiver has not staked ULP tokens before</Trans>
+              <span>Receiver has not staked ULP tokens before</span>
             </ValidationRow>
           </div>
           <div className="input-row">

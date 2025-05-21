@@ -244,7 +244,7 @@ export default function OrderEditor(props) {
         <div className="Exchange-swap-section">
           <div className="Exchange-swap-section-top">
             <div className="muted">
-              <Trans>Price</Trans>
+              <span>Price</span>
             </div>
             <div
               className="muted align-right clickable"
@@ -252,7 +252,7 @@ export default function OrderEditor(props) {
                 setTriggerPriceValue(formatAmountFree(indexTokenMarkPrice, USD_DECIMALS, 2));
               }}
             >
-              <Trans>Mark: {formatAmount(indexTokenMarkPrice, USD_DECIMALS, 2)}</Trans>
+              <span>Mark: {formatAmount(indexTokenMarkPrice, USD_DECIMALS, 2)}</span>
             </div>
           </div>
           <div className="Exchange-swap-section-bottom">
@@ -285,7 +285,7 @@ export default function OrderEditor(props) {
         {liquidationPrice && (
           <div className="Exchange-info-row">
             <div className="Exchange-info-label">
-              <Trans>Liq. Price</Trans>
+              <span>Liq. Price</span>
             </div>
             <div className="align-right">{`$${formatAmount(liquidationPrice, USD_DECIMALS, 2, true)}`}</div>
           </div>
@@ -309,7 +309,7 @@ export default function OrderEditor(props) {
       <div className="Exchange-swap-section">
         <div className="Exchange-swap-section-top">
           <div className="muted">
-            <Trans>Price</Trans>
+            <span>Price</span>
           </div>
           {fromTokenInfo && toTokenInfo && (
             <div
@@ -320,7 +320,7 @@ export default function OrderEditor(props) {
                 );
               }}
             >
-              <Trans>Mark Price: </Trans>
+              <span>Mark Price: </span>
               {formatAmount(getExchangeRate(fromTokenInfo, toTokenInfo, triggerRatioInverted), USD_DECIMALS, 2)}
             </div>
           )}
@@ -384,7 +384,7 @@ export default function OrderEditor(props) {
       {fromTokenInfo && (
         <div className="Exchange-info-row">
           <div className="Exchange-info-label">
-            <Trans>{fromTokenInfo.symbol} price</Trans>
+            <span>{fromTokenInfo.symbol} price</span>
           </div>
           <div className="align-right">{formatAmount(fromTokenInfo.minPrice, USD_DECIMALS, 2, true)} USD</div>
         </div>
@@ -392,7 +392,7 @@ export default function OrderEditor(props) {
       {toTokenInfo && (
         <div className="Exchange-info-row">
           <div className="Exchange-info-label">
-            <Trans>{toTokenInfo.symbol} price</Trans>
+            <span>{toTokenInfo.symbol} price</span>
           </div>
           <div className="align-right">{formatAmount(toTokenInfo.maxPrice, USD_DECIMALS, 2, true)} USD</div>
         </div>

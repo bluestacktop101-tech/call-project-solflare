@@ -289,7 +289,7 @@ export default function PositionsList(props) {
                         disabled={position.size.eq(0)}
                       >
                         <div className="Exchange-list-action-positions">
-                          <Trans>Close Position</Trans>
+                          <span>Close Position</span>
                         </div>
                       </button>
                     </div>
@@ -298,13 +298,13 @@ export default function PositionsList(props) {
                   <div className="App-card-row App-card-row-container">
                     <div className="App-card-row-item">
                       <div className="label">
-                        <Trans>Net Value</Trans>
+                        <span>Net Value</span>
                       </div>
                       <div>${formatAmount(position.netValue, USD_DECIMALS, 2, true)}</div>
                     </div>
                     <div className="App-card-row-item">
                       <div className="label">
-                        <Trans>Unrealized PnL</Trans>
+                        <span>Unrealized PnL</span>
                       </div>
                       <div>
                         <span
@@ -322,13 +322,13 @@ export default function PositionsList(props) {
                   <div className="App-card-row App-card-row-container">
                     <div className="App-card-row-item">
                       <div className="label">
-                        <Trans>Size</Trans>
+                        <span>Size</span>
                       </div>
                       <div>${formatAmount(position.size, USD_DECIMALS, 2, true)}</div>
                     </div>
                     <div className="App-card-row-item">
                       <div className="label">
-                        <Trans>Collateral</Trans>
+                        <span>Collateral</span>
                       </div>
                       <div className="position-list-collateral">
                         <Tooltip
@@ -340,10 +340,10 @@ export default function PositionsList(props) {
                               <>
                                 {position.hasLowCollateral && (
                                   <div>
-                                    <Trans>
+                                    <span>
                                       WARNING: This position has a low amount of collateral after deducting borrowing
                                       fees, deposit more collateral to reduce the position's liquidation risk.
-                                    </Trans>
+                                    </span>
                                     <br />
                                     <br />
                                   </div>
@@ -364,7 +364,7 @@ export default function PositionsList(props) {
 
                                 {!hideActions && (
                                   <span>
-                                    <Trans>Use the Edit Collateral icon to deposit or withdraw collateral.</Trans>
+                                    <span>Use the Edit Collateral icon to deposit or withdraw collateral.</span>
                                   </span>
                                 )}
                               </>
@@ -385,19 +385,19 @@ export default function PositionsList(props) {
                   <div className="App-card-row App-card-row-container">
                     <div className="App-card-row-item">
                       <div className="label">
-                        <Trans>Entry Price</Trans>
+                        <span>Entry Price</span>
                       </div>
                       <div>${formatAmount(position.averagePrice, USD_DECIMALS, 2, true)}</div>
                     </div>
                     <div className="App-card-row-item">
                       <div className="label">
-                        <Trans>Market Price</Trans>
+                        <span>Market Price</span>
                       </div>
                       <div>${formatAmount(position.markPrice, USD_DECIMALS, 2, true)}</div>
                     </div>
                     <div className="App-card-row-item">
                       <div className="label">
-                        <Trans>Liq. Price</Trans>
+                        <span>Liq. Price</span>
                       </div>
                       <div>${formatAmount(liquidationPrice, USD_DECIMALS, 2, true)}</div>
                     </div>
@@ -414,28 +414,28 @@ export default function PositionsList(props) {
           {positions.length !== 0 && (
             <tr className="Exchange-list-header">
               <th>
-                <Trans>Symbol</Trans>
+                <span>Symbol</span>
               </th>
               <th>
-                <Trans>Net Value</Trans>
+                <span>Net Value</span>
               </th>
               <th>
-                <Trans>Size</Trans>
+                <span>Size</span>
               </th>
               <th>
-                <Trans>Collateral</Trans>
+                <span>Collateral</span>
               </th>
               <th>
-                <Trans>Entry Price</Trans>
+                <span>Entry Price</span>
               </th>
               <th>
-                <Trans>Market Price</Trans>
+                <span>Market Price</span>
               </th>
               <th>
-                <Trans>Liq. Price</Trans>
+                <span>Liq. Price</span>
               </th>
               <th>
-                <Trans>Close Positions</Trans>
+                <span>Close Positions</span>
               </th>
             </tr>
           )}
@@ -523,16 +523,16 @@ export default function PositionsList(props) {
                           <>
                             {position.hasLowCollateral && (
                               <div>
-                                <Trans>
+                                <span>
                                   WARNING: This position has a low amount of collateral after deducting borrowing fees,
                                   deposit more collateral to reduce the position's liquidation risk.
-                                </Trans>
+                                </span>
                                 <br />
                               </div>
                             )}
                             {!hideActions && (
                               <>
-                                <Trans>Use the Edit Collateral icon to deposit or withdraw collateral.</Trans>
+                                <span>Use the Edit Collateral icon to deposit or withdraw collateral.</span>
                               </>
                             )}
                           </>
@@ -557,7 +557,7 @@ export default function PositionsList(props) {
                     disabled={position.size.eq(0)}
                   >
                     <div className="Exchange-list-action-positions">
-                      <Trans>Close</Trans>
+                      <span>Close</span>
                     </div>
                   </button>
                 </td>

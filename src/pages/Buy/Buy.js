@@ -18,10 +18,10 @@ export default function BuyUTXULP() {
             </div>
             <div className="section-title-content">
               <div className="Page-title">
-                <Trans>Buy UTX or ULP token easily!</Trans>
+                <span>Buy UTX or ULP token easily!</span>
               </div>
               <div className="Page-description fz-base fw-400 text-secondary">
-                <Trans>Easily buy UTX or ULP using your favorite payment methods</Trans>
+                <span>Easily buy UTX or ULP using your favorite payment methods</span>
               </div>
             </div>
           </div>

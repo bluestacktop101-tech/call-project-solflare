@@ -844,11 +844,11 @@ export default function PositionSeller(props) {
     const prefix = existingOrder.triggerAboveThreshold ? TRIGGER_PREFIX_ABOVE : TRIGGER_PREFIX_BELOW;
     return (
       <div className="Confirmation-box-warning">
-        <Trans>
+        <span>
           You have an active order to decrease {longOrShortText} {sizeInToken} {indexToken.symbol} ($
           {formatAmount(existingOrder.sizeDelta, USD_DECIMALS, 2, true)}) at {prefix}{" "}
           {formatAmount(existingOrder.triggerPrice, USD_DECIMALS, 2, true)}
-        </Trans>
+        </span>
       </div>
     );
   }, [existingOrder, infoTokens, longOrShortText]);
@@ -864,32 +864,32 @@ export default function PositionSeller(props) {
       if (orderOption === MARKET) {
         return (
           <div className="Confirmation-box-warning">
-            <Trans>
+            <span>
               Reducing the position at the current price will forfeit a&nbsp;
               <ExternalLink href="https://utxio.gitbook.io/utx/trading#minimum-price-change">
                 pending profit
               </ExternalLink>{" "}
               of {deltaStr}. <br />
-            </Trans>
-            <Trans>
+            </span>
+            <span>
               <br />
               Profit price: {position.isLong ? ">" : "<"} ${formatAmount(profitPrice, USD_DECIMALS, 2, true)}. This rule
               applies for the next {getTimeRemaining(minProfitExpiration)}, until {formatDateTime(minProfitExpiration)}.
-            </Trans>
+            </span>
           </div>
         );
       }
       return (
         <div className="Confirmation-box-warning">
-          <Trans>
+          <span>
             This order will forfeit a&nbsp;
             <ExternalLink href="https://utxio.gitbook.io/utx/trading#minimum-price-change">profit</ExternalLink> of{" "}
             {deltaStr}. <br />
-          </Trans>
-          <Trans>
+          </span>
+          <span>
             Profit price: {position.isLong ? ">" : "<"} ${formatAmount(profitPrice, USD_DECIMALS, 2, true)}. This rule
             applies for the next {getTimeRemaining(minProfitExpiration)}, until {formatDateTime(minProfitExpiration)}.
-          </Trans>
+          </span>
         </div>
       );
     }
@@ -911,16 +911,16 @@ export default function PositionSeller(props) {
 
   const ERROR_TOOLTIP_MSG = {
     [ErrorCode.InsufficientReceiveToken]: (
-      <Trans>
+      <span>
         Swap amount from {position.collateralToken.symbol} to {receiveToken.symbol} exceeds {receiveToken.symbol}{" "}
         available liquidity. Choose a different "Receive" token.
-      </Trans>
+      </span>
     ),
     [ErrorCode.ReceiveCollateralTokenOnly]: (
-      <Trans>
+      <span>
         Swap amount from {position.collateralToken.symbol} to {receiveToken.symbol} exceeds{" "}
         {position.collateralToken.symbol} acceptable amount. Can only receive {position.collateralToken.symbol}.
-      </Trans>
+      </span>
     ),
   };
 
@@ -999,7 +999,7 @@ export default function PositionSeller(props) {
                       setFromValue(maxAmountFormattedFree);
                     }}
                   >
-                    <Trans>MAX</Trans>
+                    <span>MAX</span>
                   </button>
                 )}
               </div>
@@ -1061,13 +1061,13 @@ export default function PositionSeller(props) {
                       renderContent={() => {
                         return (
                           <div className="text-white">
-                            <Trans>
+                            <span>
                               You can change this in the settings menu on the top right of the page.
                               <br />
                               <br />
                               Note that a low allowed slippage, e.g. less than 0.5%, may result in failed orders if
                               prices are volatile.
-                            </Trans>
+                            </span>
                           </div>
                         );
                       }}
@@ -1081,7 +1081,7 @@ export default function PositionSeller(props) {
             {orderOption === STOP && (
               <div className="Exchange-info-row">
                 <div className="Exchange-info-label">
-                  <Trans>Trigger Price</Trans>
+                  <span>Trigger Price</span>
                 </div>
                 <div className="align-right">
                   {!triggerPriceUsd && "-"}
@@ -1091,19 +1091,19 @@ export default function PositionSeller(props) {
             )}
             <div className="Exchange-info-row top-line market-price">
               <div className="Exchange-info-label">
-                <Trans>Market Price</Trans>
+                <span>Market Price</span>
               </div>
               <div className="align-right">${formatAmount(position.markPrice, USD_DECIMALS, 2, true)}</div>
             </div>
             <div className="Exchange-info-row entry-price">
               <div className="Exchange-info-label">
-                <Trans>Entry Price</Trans>
+                <span>Entry Price</span>
               </div>
               <div className="align-right">${formatAmount(position.averagePrice, USD_DECIMALS, 2, true)}</div>
             </div>
             <div className="Exchange-info-row liq-price">
               <div className="Exchange-info-label">
-                <Trans>Liq. Price</Trans>
+                <span>Liq. Price</span>
               </div>
               <div className="align-right">
                 {isClosing && orderOption !== STOP && "-"}
@@ -1127,7 +1127,7 @@ export default function PositionSeller(props) {
             </div>
             <div className="Exchange-info-row top-line size">
               <div className="Exchange-info-label">
-                <Trans>Size</Trans>
+                <span>Size</span>
               </div>
               <div className="align-right">
                 {position && position.size && fromAmount && (
@@ -1149,12 +1149,12 @@ export default function PositionSeller(props) {
                 <Tooltip
                   handle={
                     <span className="Exchange-info-label">
-                      <Trans>Collateral ({collateralToken.symbol})</Trans>
+                      <span>Collateral ({collateralToken.symbol})</span>
                     </span>
                   }
                   position="left-top"
                   renderContent={() => {
-                    return <Trans>Initial Collateral (Collateral excluding Borrow Fee).</Trans>;
+                    return <span>Initial Collateral (Collateral excluding Borrow Fee).</span>;
                   }}
                 />
               </div>
@@ -1178,7 +1178,7 @@ export default function PositionSeller(props) {
             {!keepLeverage && (
               <div className="Exchange-info-row leverage">
                 <div className="Exchange-info-label">
-                  <Trans>Leverage</Trans>
+                  <span>Leverage</span>
                 </div>
                 <div className="align-right">
                   {isClosing && "-"}
@@ -1201,7 +1201,7 @@ export default function PositionSeller(props) {
             )}
             <div className="Exchange-info-row pnl">
               <div className="Exchange-info-label">
-                <Trans>PnL</Trans>
+                <span>PnL</span>
               </div>
               <div className="align-right">
                 <span
@@ -1216,7 +1216,7 @@ export default function PositionSeller(props) {
 
             <div className="Exchange-info-row fees">
               <div className="Exchange-info-label">
-                <Trans>Fees</Trans>
+                <span>Fees</span>
               </div>
               <div className="align-right">
                 <FeesTooltip
@@ -1234,7 +1234,7 @@ export default function PositionSeller(props) {
 
             <div className={"Exchange-info-row receive PositionSeller-receive-row top-line receive"}>
               <div className="Exchange-info-label">
-                <Trans>Receive</Trans>
+                <span>Receive</span>
               </div>
 
               {!isSwapAllowed && receiveToken && (
@@ -1291,7 +1291,7 @@ export default function PositionSeller(props) {
                           disabled: true,
                           message: (
                             <div>
-                              <Trans>Insufficient Available Liquidity to swap to {tokenOptionInfo.symbol}:</Trans>
+                              <span>Insufficient Available Liquidity to swap to {tokenOptionInfo.symbol}:</span>
                               <br />
                               <br />
                               <StatsTooltipRow

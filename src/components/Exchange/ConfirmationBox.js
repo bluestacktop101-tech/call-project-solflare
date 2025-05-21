@@ -294,7 +294,7 @@ export default function ConfirmationBox(props) {
     if (spreadInfo && spreadInfo.isHigh) {
       return (
         <div className="Confirmation-box-warning">
-          <Trans>The spread is {`>`} 1%, please ensure the trade details are acceptable before confirming</Trans>
+          <span>The spread is {`>`} 1%, please ensure the trade details are acceptable before confirming</span>
         </div>
       );
     }
@@ -328,10 +328,10 @@ export default function ConfirmationBox(props) {
     if (collateralSpreadInfo && collateralSpreadInfo.isHigh) {
       return (
         <div className="Confirmation-box-warning">
-          <Trans>
+          <span>
             Transacting with a depegged stable coin is subject to spreads reflecting the worse of current market price
             or $1.00, with transactions involving multiple stablecoins may have multiple spreads.
-          </Trans>
+          </span>
         </div>
       );
     }
@@ -347,9 +347,9 @@ export default function ConfirmationBox(props) {
     if (isSwap) {
       return (
         <div className="Confirmation-box-warning">
-          <Trans>
+          <span>
             Fees are high to swap from {fromToken.symbol} to {toToken.symbol}.
-          </Trans>
+          </span>
         </div>
       );
     }
@@ -361,10 +361,10 @@ export default function ConfirmationBox(props) {
     const collateralToken = getToken(chainId, collateralTokenAddress);
     return (
       <div className="Confirmation-box-warning">
-        <Trans>
+        <span>
           Fees are high to swap from {fromToken.symbol} to {collateralToken.symbol}. <br />
           {collateralToken.symbol} is needed for collateral.
-        </Trans>
+        </span>
       </div>
     );
   }, [feeBps, isSwap, collateralTokenAddress, chainId, fromToken.symbol, toToken.symbol, orderOption]);
@@ -389,9 +389,9 @@ export default function ConfirmationBox(props) {
         <div>
           <div className="Confirmation-box-info">
             <span>
-              <Trans>
+              <span>
                 You have multiple existing Increase {longOrShortText} {indexToken.symbol} limit orders{" "}
-              </Trans>
+              </span>
             </span>
             <span onClick={() => setIsLimitOrdersVisible((p) => !p)} className="view-orders">
               ({isLimitOrdersVisible ? t`hide` : t`view`})
@@ -412,7 +412,7 @@ export default function ConfirmationBox(props) {
                       &nbsp;{triggerPricePrefix} ${formatAmount(triggerPrice, USD_DECIMALS, 2, true)}
                     </p>
                     <button onClick={() => onCancelOrderClick(order)}>
-                      <Trans>Cancel</Trans>
+                      <span>Cancel</span>
                     </button>
                   </li>
                 );
@@ -424,11 +424,11 @@ export default function ConfirmationBox(props) {
     }
     return (
       <div className="Confirmation-box-info">
-        <Trans>
+        <span>
           You have an active Limit Order to Increase {longOrShortText} {sizeInToken} {indexToken.symbol} ($
           {formatAmount(existingOrder.sizeDelta, USD_DECIMALS, 2, true)}) at price $
           {formatAmount(existingOrder.triggerPrice, USD_DECIMALS, 2, true)}
-        </Trans>
+        </span>
       </div>
     );
   }, [existingOrder, isSwap, chainId, existingOrders, isLong, isLimitOrdersVisible, onCancelOrderClick]);
@@ -470,7 +470,7 @@ export default function ConfirmationBox(props) {
                     })
                   }
                 >
-                  <Trans>Cancel</Trans>
+                  <span>Cancel</span>
                 </button>
               </li>
             );
@@ -514,7 +514,7 @@ export default function ConfirmationBox(props) {
         >
           <div className="content-modal-confirm-swap text-secondary fz-base fw-400">
             <div className="text-primary fz-md fw-600">
-              <Trans>Pay</Trans>&nbsp;{formatAmount(fromAmount, fromToken.decimals, 4, true)} {fromToken.symbol}
+              <span>Pay</span>&nbsp;{formatAmount(fromAmount, fromToken.decimals, 4, true)} {fromToken.symbol}
             </div>
             ~${formatAmount(fromUsdMin, USD_DECIMALS, 2, true)}
           </div>
@@ -528,7 +528,7 @@ export default function ConfirmationBox(props) {
             }}
           >
             <div className="text-primary  fz-md fw-600">
-              <Trans>Receive</Trans>&nbsp;{formatAmount(toAmount, toToken.decimals, 4, true)} {toToken.symbol}
+              <span>Receive</span>&nbsp;{formatAmount(toAmount, toToken.decimals, 4, true)} {toToken.symbol}
             </div>
             ~${formatAmount(toUsdMax, USD_DECIMALS, 2, true)}
           </div>
@@ -624,7 +624,7 @@ export default function ConfirmationBox(props) {
             <div className="PositionEditor-accept-profit-warning">
               <Checkbox isChecked={isProfitWarningAccepted} setIsChecked={setIsProfitWarningAccepted}>
                 <span className="muted">
-                  <Trans>Forfeit profit</Trans>
+                  <span>Forfeit profit</span>
                 </span>
               </Checkbox>
             </div>
@@ -725,7 +725,7 @@ export default function ConfirmationBox(props) {
             <div className="PositionEditor-allow-higher-slippage">
               <Checkbox isChecked={isTriggerWarningAccepted} setIsChecked={setIsTriggerWarningAccepted}>
                 <span className="muted font-sm">
-                  <Trans>I am aware of the trigger orders</Trans>
+                  <span>I am aware of the trigger orders</span>
                 </span>
               </Checkbox>
             </div>
@@ -807,7 +807,7 @@ export default function ConfirmationBox(props) {
         {!isMarketOrder && (
           <div className="Exchange-info-row">
             <div className="Exchange-info-label">
-              <Trans>Limit Price</Trans>
+              <span>Limit Price</span>
             </div>
             <div className="align-right">{getExchangeRateDisplay(triggerRatio, fromTokenInfo, toTokenInfo)}</div>
           </div>
@@ -822,7 +822,7 @@ export default function ConfirmationBox(props) {
         {toTokenUsd && (
           <div className="Exchange-info-row">
             <div className="Exchange-info-label">
-              <Trans>{toTokenInfo.symbol} Price</Trans>
+              <span>{toTokenInfo.symbol} Price</span>
             </div>
             <div className="align-right">{toTokenUsd} USD</div>
           </div>

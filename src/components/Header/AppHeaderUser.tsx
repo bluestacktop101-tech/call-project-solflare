@@ -84,7 +84,7 @@ export function AppHeaderUser({
           openSettings={openSettings}
         />
         <ConnectWalletButton onClick={connectWallet}>
-          {small ? <Trans>Connect</Trans> : <Trans>Connect Wallet</Trans>}
+          {small ? <span>Connect</span> : <span>Connect Wallet</span>}
         </ConnectWalletButton>
       </div>
     );

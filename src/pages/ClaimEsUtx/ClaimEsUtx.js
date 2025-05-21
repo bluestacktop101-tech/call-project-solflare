@@ -288,46 +288,46 @@ export default function ClaimEsUtx({ setPendingTxns }) {
     <div className="ClaimEsUtx Page page-layout">
       <div className="Page-title-section mt-0">
         <div className="Page-title">
-          <Trans>Claim esUTX</Trans>
+          <span>Claim esUTX</span>
         </div>
         {!isArbitrum && (
           <div className="Page-description">
             <br />
-            <Trans>Please switch your network to Arbitrum.</Trans>
+            <span>Please switch your network to Arbitrum.</span>
           </div>
         )}
         {isArbitrum && (
           <div>
             <div className="Page-description">
               <br />
-              <Trans>You have {formatAmount(esUtxIouBalance, 18, 2, true)} esUTX (IOU) tokens.</Trans>
+              <span>You have {formatAmount(esUtxIouBalance, 18, 2, true)} esUTX (IOU) tokens.</span>
               <br />
               <br />
-              <Trans>The address of the esUTX (IOU) token is {esUtxIouAddress}.</Trans>
+              <span>The address of the esUTX (IOU) token is {esUtxIouAddress}.</span>
               <br />
-              <Trans>
+              <span>
                 The esUTX (IOU) token is transferrable. You can add the token to your wallet and send it to another
                 address to claim if you'd like.
-              </Trans>
+              </span>
               <br />
               <br />
-              <Trans>Select your vesting option below then click "Claim".</Trans>
+              <span>Select your vesting option below then click "Claim".</span>
               <br />
-              <Trans>
+              <span>
                 After claiming, the esUTX tokens will be airdropped to your account on the selected network within 7
                 days.
-              </Trans>
+              </span>
               <br />
-              <Trans>The esUTX tokens can be staked or vested at any time.</Trans>
+              <span>The esUTX tokens can be staked or vested at any time.</span>
               <br />
-              <Trans>
+              <span>
                 Your esUTX (IOU) balance will decrease by your claim amount after claiming, this is expected behaviour.
-              </Trans>
+              </span>
               <br />
-              <Trans>
+              <span>
                 You can check your claim history{" "}
                 <ExternalLink href={`https://arbiscan.io/token/${esUtxIouAddress}?a=${account}`}>here</ExternalLink>.
-              </Trans>
+              </span>
             </div>
             <br />
             <div className="ClaimEsUtx-vesting-options">
@@ -336,7 +336,7 @@ export default function ClaimEsUtx({ setPendingTxns }) {
                 isChecked={selectedOption === VEST_WITH_GMX_ARB}
                 setIsChecked={() => setSelectedOption(VEST_WITH_GMX_ARB)}
               >
-                <Trans>Vest with UTX on Arbitrum</Trans>
+                <span>Vest with UTX on Arbitrum</span>
                 <img src={arbitrumIcon} alt="Arbitrum" />
               </Checkbox>
               <Checkbox
@@ -344,7 +344,7 @@ export default function ClaimEsUtx({ setPendingTxns }) {
                 isChecked={selectedOption === VEST_WITH_GLP_ARB}
                 setIsChecked={() => setSelectedOption(VEST_WITH_GLP_ARB)}
               >
-                <Trans>Vest with ULP on Arbitrum</Trans>
+                <span>Vest with ULP on Arbitrum</span>
                 <img src={arbitrumIcon} alt="Arbitrum" />
               </Checkbox>
               <Checkbox
@@ -352,7 +352,7 @@ export default function ClaimEsUtx({ setPendingTxns }) {
                 isChecked={selectedOption === VEST_WITH_GMX_AVAX}
                 setIsChecked={() => setSelectedOption(VEST_WITH_GMX_AVAX)}
               >
-                <Trans>Vest with UTX on Avalanche</Trans>
+                <span>Vest with UTX on Avalanche</span>
                 <img src={avaIcon} alt="Avalanche" />
               </Checkbox>
               <Checkbox
@@ -360,23 +360,23 @@ export default function ClaimEsUtx({ setPendingTxns }) {
                 isChecked={selectedOption === VEST_WITH_GLP_AVAX}
                 setIsChecked={() => setSelectedOption(VEST_WITH_GLP_AVAX)}
               >
-                <Trans>Vest with ULP on Avalanche</Trans>
+                <span>Vest with ULP on Avalanche</span>
                 <img src={avaIcon} alt="Avalanche" />
               </Checkbox>
             </div>
             <br />
             {!error && (
               <div className="muted">
-                <Trans>
+                <span>
                   You can currently vest a maximum of {formatAmount(maxVestableAmount, 18, 2, true)} esUTX tokens at a
                   ratio of {formatAmount(currentRatio, 4, 2, true)} {stakingToken} to 1 esUTX.
-                </Trans>
+                </span>
                 {shouldShowStakingAmounts && `${formatAmount(initialStakingAmount, 18, 2, true)}.`}
                 <br />
-                <Trans>
+                <span>
                   After claiming you will be able to vest a maximum of {formatAmount(nextMaxVestableEsUtx, 18, 2, true)}{" "}
                   esUTX at a ratio of {formatAmount(nextRatio, 4, 2, true)} {stakingToken} to 1 esUTX.
-                </Trans>
+                </span>
                 {shouldShowStakingAmounts && `${formatAmount(nextStakingAmount, 18, 2, true)}.`}
                 <br />
                 <br />
@@ -384,7 +384,7 @@ export default function ClaimEsUtx({ setPendingTxns }) {
             )}
             <div>
               <div className="ClaimEsUtx-input-label muted">
-                <Trans>Amount to claim</Trans>
+                <span>Amount to claim</span>
               </div>
               <div className="ClaimEsUtx-input-container">
                 <input type="number" placeholder="0.0" value={value} onChange={(e) => setValue(e.target.value)} />
@@ -393,7 +393,7 @@ export default function ClaimEsUtx({ setPendingTxns }) {
                     className="ClaimEsUtx-max-button"
                     onClick={() => setValue(formatAmountFree(esUtxIouBalance, 18, 18))}
                   >
-                    <Trans>MAX</Trans>
+                    <span>MAX</span>
                   </div>
                 )}
               </div>

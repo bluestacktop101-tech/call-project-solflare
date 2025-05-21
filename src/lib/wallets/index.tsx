@@ -340,13 +340,13 @@ export function showUnsupportedNetworkToast() {
 
   helperToast.error(
     <div>
-      <Trans>
+      <span>
         <div>Your wallet is not connected to {getChainName(chainId)}.</div>
         <br />
         <div className="clickable underline" onClick={() => switchNetwork(chainId, true)}>
           Switch to {getChainName(chainId)}
         </div>
-      </Trans>
+      </span>
     </div>
   );
 }
