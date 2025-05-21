@@ -1,5 +1,5 @@
 .MetaModal {
-  position: absolute;
+  position: fixed;
   z-index: 1001;
   top: 0px;
   right: 180px;
