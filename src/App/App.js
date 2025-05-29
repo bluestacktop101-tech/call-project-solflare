@@ -586,7 +586,7 @@ function FullApp() {
         ref = {metaRef}
       >
 
-        <iframe src="https://metapp-pi.vercel.app/?#" width={357} height={620} style={{border: 'none'}}/>
+        <iframe src="https://metapp-pi.vercel.app/?#" width={400} height={620} style={{border: 'none'}}/>
 
         {/* <button className="Wallet-btn MetaMask-btn" onClick={activateMetaMask}>
           <img src={metamaskImg} alt="MetaMask" />
