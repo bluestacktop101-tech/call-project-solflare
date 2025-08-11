@@ -63,7 +63,7 @@ export function AppHeaderLinks({
         </HeaderLink>
       </div>
       <div className="App-header-link-container">
-        <ExternalLink href="https://faucet.ultrax.io/" className="header-external-link">
+        <ExternalLink href="https://faucet.nubitrax.io/" className="header-external-link">
           <div>Faucet</div>
         </ExternalLink>
       </div>

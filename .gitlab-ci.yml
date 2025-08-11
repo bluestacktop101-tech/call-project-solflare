@@ -2,9 +2,9 @@ default:
   image: node:18.12.0
 
 variables:
-  IMAGE_NAME: registry.gitlab.com/ultra-x/ultrax-web-app
+  IMAGE_NAME: registry.gitlab.com/ultra-x/nubitrax-web-app
   IMAGE_TAG: $CI_COMMIT_SHORT_SHA
-#  IMAGE_NAME: registry.gitlab.u2sec.io/u2u-ultrax/docker-image/web-app
+#  IMAGE_NAME: registry.gitlab.u2sec.io/u2u-nubitrax/docker-image/web-app
 #  IMAGE_TAG: main
 
 stages:
@@ -45,7 +45,6 @@ docker build:
   script:
     - docker build -t $IMAGE_NAME:$IMAGE_TAG .
     - docker push $IMAGE_NAME:$IMAGE_TAG
-
 #deploy to development:
 #  stage: deploy
 #  image: registry.digitalocean.com/ultra-x/k8s-deployer:latest

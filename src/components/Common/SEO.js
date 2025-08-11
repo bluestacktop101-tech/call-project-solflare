@@ -4,7 +4,7 @@ import { t } from "@lingui/macro";
 function SEO(props) {
   const { children, ...customMeta } = props;
   const meta = {
-    title: t`UTX | Decentralized Perpetual Exchange`,
+    title: t`NBX | Decentralized Perpetual Exchange`,
     description: t`Trade spot or perpetual BTC, ETH and other top cryptocurrencies with up to 50x leverage directly from your wallet on Arbitrum and Avalanche.`,
     image: "https://utx.io/og.png",
     type: "exchange",

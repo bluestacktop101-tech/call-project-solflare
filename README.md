@@ -11,29 +11,29 @@
 - Mac: npm run start
 - Window: npm run start-win
 
-# UltraX Dex Platform
+# Nubitrax Dex Platform
 
-**What is UltraX?**
+**What is Nubitrax?**
 
-To begin, we should make clear the distinctions between the different areas of "UltraX", some of which may confuse new users.
+To begin, we should make clear the distinctions between the different areas of "Nubitrax", some of which may confuse new users.
 
-- **The Ultrax Protocol**: A suite of persistent, non-upgradable smart contracts that together create an automated market maker, a protocol that facilitates peer-to-peer market making and swapping of ERC-20, BEP-20 tokens , Bridge on the EVM Chain and BITCOIN.
-- **The Ultrax Interface**: A web interface that allows for easy interaction with the Uniswap protocol. The interface is only one of many ways one may interact with the Uniswap protocol.
-- **UltraX Governance**: A governance system for governing the Ultrax Protocol, enabled by the UTX token.
+- **The Nubitrax Protocol**: A suite of persistent, non-upgradable smart contracts that together create an automated market maker, a protocol that facilitates peer-to-peer market making and swapping of ERC-20, BEP-20 tokens , Bridge on the EVM Chain and BITCOIN.
+- **The Nubitrax Interface**: A web interface that allows for easy interaction with the Uniswap protocol. The interface is only one of many ways one may interact with the Uniswap protocol.
+- **Nubitrax Governance**: A governance system for governing the Nubitrax Protocol, enabled by the UTX token.
 
 **UItraX Exchange:**
 
-Ultrax Exchange is a Decentralized Trading & Exchange platform designed to provide a transparent, trustless, and fully on-chain trading platform.
+Nubitrax Exchange is a Decentralized Trading & Exchange platform designed to provide a transparent, trustless, and fully on-chain trading platform.
 With the core being an on-chain orderbook matching engine, UItraX Exchange helps traders to have full control over their orders while reducing transaction costs and remains the same trading experience in a Centralized Exchange.
 V1 is built for EVM blockchains and is completely permissionless. Partners can work with Position Exchange’s on-chain central orderbook to share liquidity and power unique features for a better user experience.
 
 V2 will support follow things:
 
 - Swap
-  In the Swap of UltraX Interface, the EVM tokens (ERC-20, BEP-20) are supported.
+  In the Swap of Nubitrax Interface, the EVM tokens (ERC-20, BEP-20) are supported.
 - Bridge
 
-  UltraX Bridge is software protocols that **facilitate the movement of assets and data between different blockchain networks**, enabling interoperability within the decentralized finance ecosystem. EVM tokens (Ethereum, BSC, Polygon, Arbitrum, Optimism) UTX Governance token, Internet Computer and Bitcorn are available.
+  Nubitrax Bridge is software protocols that **facilitate the movement of assets and data between different blockchain networks**, enabling interoperability within the decentralized finance ecosystem. EVM tokens (Ethereum, BSC, Polygon, Arbitrum, Optimism) UTX Governance token, Internet Computer and Bitcorn are available.
 
 **Website:**
 
@@ -47,7 +47,7 @@ The website contains modules like Trade, Dashboard, Earn and Buy.
 
 2.  Dashboard
 
-    The dashboard page displays the current status of UltraX Exchange.
+    The dashboard page displays the current status of Nubitrax Exchange.
 
     - 24h Volume
     - Open Interest
@@ -101,16 +101,16 @@ The website contains modules like Trade, Dashboard, Earn and Buy.
 
     - ULP
 
-      User can buy / Sell ULP from UltraX Exchange direactly.
+      User can buy / Sell ULP from Nubitrax Exchange direactly.
 
       - Sell / Buy Listed Token (ETH, USDT, BTC, BNB)
 
-5.  UltraX Faucet
+5.  Nubitrax Faucet
 
-    You can get UltraX faucet in https://faucet.ultrax.io/
+    You can get Nubitrax faucet in https://faucet.nubitrax.io/
 
-6.  UltraX Doc
+6.  Nubitrax Doc
 
     https://utxio.gitbook.io/utx (old version)
 
-    We are updating the UltraX Documentation for moving to EVM.
+    We are updating the Nubitrax Documentation for moving to EVM.

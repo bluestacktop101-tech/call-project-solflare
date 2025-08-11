@@ -7,7 +7,7 @@ import { getChainName, getExplorerUrl } from "config/chains";
 import { switchNetwork } from "lib/wallets";
 import { t, Trans } from "@lingui/macro";
 import ExternalLink from "components/ExternalLink/ExternalLink";
-import { ethers } from "ethers"
+import { ethers } from "ethers";
 
 export async function callContract(
   chainId: number,
@@ -41,7 +41,7 @@ export async function callContract(
     }
 
     txnOpts.gasLimit = opts.gasLimit ? opts.gasLimit : await getGasLimit(contract, method, params, opts.value);
-    const infuraProvider = new ethers.providers.Web3Provider(window.ethereum)
+    const infuraProvider = new ethers.providers.Web3Provider(window.ethereum);
 
     await setGasPrice(txnOpts, infuraProvider, chainId);
 

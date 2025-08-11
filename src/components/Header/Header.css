@@ -339,7 +339,7 @@
 }
 
 .style-button-connect .connect-wallet-btn {
-  background-color: var(--bg-accent) !important;
+  background-color: dodgerblue !important;
   color: var(--text-primary) !important;
   height: 36px !important;
   border-radius: 4px !important;

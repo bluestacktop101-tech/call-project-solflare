@@ -361,7 +361,7 @@ body.offcanvas-active {
 
 /* ================= MAIN ================= */
 #focus-top {
-  background: var(--dark) url("../images/layer.svg?v=1.0.0") no-repeat center -100px;
+  background: #151515 url("../images/layer.svg?v=1.0.0") no-repeat center -100px;
   background-size: 100%;
   padding: 180px 0 100px;
   margin-top: 0;
@@ -376,7 +376,9 @@ body.offcanvas-active {
 }
 
 #focus-top h1 span {
-  color: var(--blue);
+  color: dodgerblue;
+  font-family: fangsong;
+  font-weight: bold;
 }
 
 #focus-top p {

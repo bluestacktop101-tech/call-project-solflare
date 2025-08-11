@@ -14,7 +14,7 @@ const Homepage = () => {
             <div className="row">
               <div className="col-12 col-sm-9 col-md-8 col-xl-7">
                 <h1 className="animate a_01">
-                  <span className="animate a_02">UltraX</span> is Decentralized Perpetual{" "}
+                  <span className="animate a_02">Nubitrax</span> is Decentralized Perpetual{" "}
                   <span className="animate a_03">Exchange</span>
                 </h1>
                 <p className="animate a_04">
@@ -23,8 +23,8 @@ const Homepage = () => {
                 </p>
                 <div className="group-btn animate a_05">
                   <span
-                    className="btn-a btn-blue"
-                    style={{ cursor: "pointer", userSelect: "none" }}
+                    className="btn-a"
+                    style={{ cursor: "pointer", userSelect: "none", border: "1px solid dodgerblue" }}
                     onClick={() => history.push("/trade")}
                   >
                     START TRADING

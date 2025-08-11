@@ -31,8 +31,8 @@ export function RedirectPopupModal({
       <br />
       <span>
         The website is a community deployed and maintained instance of the open source{" "}
-        <ExternalLink href="https://gitlab.com/ultra-derivative/ultrax-web-app">U2U front end</ExternalLink>, hosted and
-        served on the distributed, peer-to-peer <ExternalLink href="https://ipfs.io/">IPFS network</ExternalLink>.
+        <ExternalLink href="https://gitlab.com/ultra-derivative/nubitrax-web-app">U2U front end</ExternalLink>, hosted
+        and served on the distributed, peer-to-peer <ExternalLink href="https://ipfs.io/">IPFS network</ExternalLink>.
       </span>
       <br />
       <br />

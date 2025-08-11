@@ -3014,7 +3014,7 @@ msgid "UTX transfers not yet enabled"
 msgstr "Las transferencias de UTX aún no están habilitadas"
 
 #: src/components/Common/SEO.js
-msgid "UTX | Decentralized Perpetual Exchange"
+msgid "NBX | Decentralized Perpetual Exchange"
 msgstr ""
 
 #: src/components/Exchange/PositionsList.js
@@ -3367,7 +3367,7 @@ msgid "You will receive at least {0} {1} if this order is executed. The executio
 msgstr "Tu recibirás al menos {0} {1} si esta orden se ejecuta. El precio de ejecución puede variar dependiendo de las comisiones de intercambio en el momento en el que la orden es ejecutada."
 
 #: src/pages/Stake/StakeV2.js
-msgid "Your UltraX Rewards"
+msgid "Your Nubitrax Rewards"
 msgstr ""
 
 #: src/pages/ClaimEsUtx/ClaimEsUtx.js

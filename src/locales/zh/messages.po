@@ -3014,7 +3014,7 @@ msgid "UTX transfers not yet enabled"
 msgstr "尚未启用GMX转账功能"
 
 #: src/components/Common/SEO.js
-msgid "UTX | Decentralized Perpetual Exchange"
+msgid "NBX | Decentralized Perpetual Exchange"
 msgstr ""
 
 #: src/components/Exchange/PositionsList.js
@@ -3367,7 +3367,7 @@ msgid "You will receive at least {0} {1} if this order is executed. The executio
 msgstr "如果该订单被执行，您将至少收到{0} {1} 确切的执行价格可能会根据订单执行时的交易费用而变化"
 
 #: src/pages/Stake/StakeV2.js
-msgid "Your UltraX Rewards"
+msgid "Your Nubitrax Rewards"
 msgstr ""
 
 #: src/pages/ClaimEsUtx/ClaimEsUtx.js
