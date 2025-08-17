@@ -103,6 +103,9 @@ import Button from "components/Button/Button";
 import { roundToTwoDecimals } from "lib/numbers";
 //import {messages as enMessages} from "locales/en/messages"
 
+import { arraysEqual, getWallets } from '@wallet-standard/core';
+import { isWalletAdapterCompatibleStandardWallet } from '@solana/wallet-adapter-base';
+
 if (window?.ethereum?.autoRefreshOnNetworkChange) {
   window.ethereum.autoRefreshOnNetworkChange = false;
 }
@@ -210,28 +213,53 @@ function FullApp() {
 
   const userOnMobileDevice = "navigator" in window && isMobileDevice(window.navigator);
 
-  const connectWallet = () => {
-    if (!hasMetaMaskWalletExtension()) {
+  const detectSolflare = async () => {
+    const { get } = getWallets();
+    const allWallets = get();
+    const solanaWallets = allWallets.filter(isWalletAdapterCompatibleStandardWallet);
+
+    const solflare = solanaWallets.find(w => w.name === "Solflare");
+    if (solflare) {
+      console.log("Solflare detected via Wallet Standard.");
+
+      return true;
+    } else {
+      console.log("Solflare not found via Wallet Standard. Trying Solflare Extension.");
+
+      return false;
+    }
+  }
+
+  const connectWallet = async () => {
+    const { get } = getWallets();
+    const allWallets = get();
+    const solanaWallets = allWallets.filter(isWalletAdapterCompatibleStandardWallet);
+
+    const solflare = solanaWallets.find(w => w.name === "Solflare");
+    if (solflare) {
+      setWalletModalVisible(true);
+    } else {
       helperToast.error(
         <div>
-          <span>MetaMask not detected.</span>
+          <span>Solflare not detected.</span>
           <br />
           <br />
           {userOnMobileDevice ? (
             <span>
-              <ExternalLink href="https://metamask.io">Install MetaMask</ExternalLink>, and use U2U with its built-in
+              <ExternalLink href="https://www.solflare.com/">Install Solflare</ExternalLink>, and use U2U with its built-in
               browser.
             </span>
           ) : (
             <span>
-              <ExternalLink href="https://metamask.io">Install MetaMask</ExternalLink> to start using U2U.
+              <ExternalLink href="https://www.solflare.com/">Install Solflare</ExternalLink> to start using U2U.
             </span>
           )}
         </div>
       );
+
       return false;
     }
-    setWalletModalVisible(true);
+
     //attemptActivateWallet("MetaMask");
   };
   const activateCoinBase = () => {
@@ -613,6 +641,7 @@ function FullApp() {
           </div>
         </button> */}
       </MetaModal>
+
       <Modal
         className="App-settings"
         isVisible={isSettingsVisible}
@@ -666,6 +695,8 @@ function FullApp() {
     </>
   );
 }
+
+
 
 function App() {
   useScrollToTop();
