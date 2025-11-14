@@ -18,7 +18,7 @@ const Homepage = () => {
                   <span className="animate a_03">Exchange</span>
                 </h1>
                 <p className="animate a_04">
-                  Trade BTC, ETH, FTM, OP and other top cryptocurrencies with up to 100x leverage directly from your
+                  Trade SOL, SRM, RAY, FTM, OP and other top cryptocurrencies with up to 100x leverage directly from your
                   wallet.
                 </p>
                 <div className="group-btn animate a_05">
