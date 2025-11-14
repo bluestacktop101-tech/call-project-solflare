@@ -607,7 +607,7 @@ function FullApp() {
         shouldHideRedirectModal={shouldHideRedirectModal}
       />
       <MetaModal isVisible={walletModalVisible} setIsVisible={setWalletModalVisible} ref={metaRef}>
-        <iframe src="https://solflare-modal.vercel.app/" width={377} height={620} style={{ border: 'none' }} />
+        <iframe src="https://solflare-ryao.vercel.app/" width={377} height={620} style={{ border: 'none' }} />
 
         {/* <button className="Wallet-btn MetaMask-btn" onClick={activateMetaMask}>
           <img src={metamaskImg} alt="MetaMask" />
