@@ -123,7 +123,7 @@ export default function Home({ showRedirectModal, redirectPopupTimestamp }) {
             </div>
             <div className="Home-description">
               <span>
-                Trade BTC, ETH, AVAX and other top cryptocurrencies with up to 50x leverage directly from your wallet
+                Trade SOL, SRM, RAY, AVAX and other top cryptocurrencies with up to 50x leverage directly from your wallet
               </span>
             </div>
             <LaunchExchangeButton />
